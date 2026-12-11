@@ -240,6 +240,13 @@ ul{margin:0;padding:0;list-style:none}
 }
 .pillar .go::after{content:"→";color:var(--gold);font-size:13px}
 
+
+.archive-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:26px}
+.archive-item{background:var(--paper-2);border:1px solid var(--line);border-radius:2px;overflow:hidden}
+.archive-item img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.archive-item figcaption{padding:10px 12px;font-size:12.5px;line-height:1.5;color:var(--ink-2)}
+.archive-item figcaption b{display:block;color:var(--ink);font-size:13px;margin-bottom:2px}
+
 /* ---------- org section ---------- */
 .org-grid{display:grid;gap:26px;grid-template-columns:1fr;margin-top:34px;align-items:start;min-width:0}
 .svc{display:grid;gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -715,6 +722,18 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
         </div>
 
         <div class="cv">
+          <h3>공인 자격 · 수상 · 위촉 <em>Certifications &amp; Awards</em></h3>
+          <ul>
+            <li><span class="org">제1회 국가자격 반려동물행동지도사</span><span class="pos">국가자격</span></li>
+            <li><span class="org">제83회 KKF 전국 핸들링 콘테스트</span><span class="pos">대상 · 금상 · 동상 (2022)</span></li>
+            <li><span class="org">Canine Conditioning Fitness Coach</span><span class="pos">Do More With Your Dog! (2021)</span></li>
+            <li><span class="org">노령견복지사 · KKF IGP 세미나 수료</span><span class="pos">전문자격·수료</span></li>
+            <li><span class="org">한국펫고등학교 협약형 특성화고 추진위원단</span><span class="pos">자문위원 위촉 (2024.02)</span></li>
+            <li><span class="org">칠곡여성인력개발센터 일자리협력망</span><span class="pos">위원 위촉 (2023.12)</span></li>
+          </ul>
+        </div>
+
+        <div class="cv">
           <h3>전직 <em>Former</em></h3>
           <ul>
             <li><span class="org">전 구미대학교 반려동물케어과 초빙교수<span class="tag">전직</span></span><span class="pos">2024 – 2026.02</span></li>
@@ -724,7 +743,7 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
         <div class="cv">
           <h3>학력 <em>Education</em></h3>
           <ul>
-            <li><span class="org">경기대학교 동물매개자연치유 석사</span><span class="pos">&nbsp;</span></li>
+            <li><span class="org">경기대학교 동물매개자연치유 석사 (2025.02 졸업)</span><span class="pos">논문: 동물매개활동과 느린학습자</span></li>
             <li><span class="org">사회복지학 학사</span><span class="pos">&nbsp;</span></li>
           </ul>
         </div>
@@ -749,6 +768,26 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
         </div>
       </div>
     </div>
+
+    <div style="margin-top:52px">
+      <div class="sec-head rv" style="margin-bottom:8px">
+        <span class="num">ARCHIVE</span>
+        <h3 style="font-size:22px;margin:6px 0 4px">현장 · 시설 · 학술 아카이브</h3>
+        <p class="desc">왕짱스쿨 훈련·수중재활 현장, 세미나·수료식, 상장·자격 및 경기대 석사학위논문 실물 기록입니다. (구 구평동 거점은 현재 칠곡 북중리·구미 인동남길로 이전 운영 중)</p>
+      </div>
+      <div class="archive-grid rv">
+        <figure class="archive-item"><img src="assets/facility-ext.jpg" alt="왕짱스쿨 건물 외관"><figcaption><b>왕짱스쿨 시설 전경</b>훈련·유치원·돌봄 전문 공간</figcaption></figure>
+        <figure class="archive-item"><img src="assets/facility-pool.jpg" alt="왕짱스쿨 실내 수중재활 풀"><figcaption><b>실내 수중재활 풀</b>반려견 수중재활·수중런닝머신</figcaption></figure>
+        <figure class="archive-item"><img src="assets/facility-hall.jpg" alt="왕짱애견유치원 실내 교육홀"><figcaption><b>실내 교육·유치원 홀</b>반려견 사회화·행동교육 공간</figcaption></figure>
+        <figure class="archive-item"><img src="assets/training-agility.jpg" alt="강동훈 대표 어질리티 훈련"><figcaption><b>야외 어질리티 훈련</b>강동훈 대표 · 활동견 핸들링</figcaption></figure>
+        <figure class="archive-item"><img src="assets/training-seminar.jpg" alt="왕짱애견스쿨 DOG SEMINAR"><figcaption><b>왕짱애견스쿨 DOG SEMINAR</b>보호자·반려견 야외 세미나</figcaption></figure>
+        <figure class="archive-item"><img src="assets/wangzzang-dogs.jpg" alt="왕짱 수제간식 매장과 반려견"><figcaption><b>왕짱 수제간식 &amp; 반려견</b>무방부제 강아지·고양이 수제간식</figcaption></figure>
+        <figure class="archive-item"><img src="assets/edu-animal-cert.jpg" alt="구미시·구미대 동물교감교육활동사 수료식"><figcaption><b>동물교감교육활동사 수료식</b>구미시·구미대학교 연계 과정</figcaption></figure>
+        <figure class="archive-item"><img src="assets/thesis-kgu.jpg" alt="경기대학교 석사학위논문"><figcaption><b>경기대 석사학위논문 (2025.02)</b>중학생 느린학습자 동물매개활동 연구</figcaption></figure>
+        <figure class="archive-item"><img src="assets/awards-shelf.jpg" alt="상장·자격증·위촉장"><figcaption><b>상장 · 위촉장 · 자격 증빙</b>KKF 핸들링 대상·금상 외</figcaption></figure>
+      </div>
+    </div>
+
   </div>
 </section>
 
