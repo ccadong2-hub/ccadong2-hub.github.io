@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F2E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A1523" media="(prefers-color-scheme: dark)">
+<title>왕짱 × 펫헬스케어아카데미 통합 홈페이지</title>
+<meta name="description" content="왕짱반려견스쿨(유치원·훈련·호텔·그루밍·24시 무인 수제간식·로컬펫푸드), 펫헬스케어아카데미협회(시민교육·진로체험), 펫헬스케어아카데미공익협회(느린학습자·발달장애인 동물교감·동물복지) 공식 통합 홈페이지">
+<meta name="keywords" content="왕짱, 왕짱반려견스쿨, 왕짱수제간식, 구미 애견유치원, 칠곡 애견유치원, 구미 24시 무인 수제간식, 펫헬스케어아카데미협회, 펫헬스케어아카데미공익협회, 구미 반려동물 교육, 동물매개활동">
+<meta property="og:type" content="website">
+<meta property="og:title" content="왕짱 × 펫헬스케어아카데미 통합 홈페이지">
+<meta property="og:description" content="왕짱반려견스쿨 · 왕짱 수제간식 · 펫헬스케어아카데미협회 · 공익협회 공식 안내">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://ccadong2-hub.github.io/">
+<meta property="og:image" content="https://ccadong2-hub.github.io/assets/logo-mark.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ccadong2-hub.github.io/">
+<meta name="robots" content="index,follow">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "왕짱 × 펫헬스케어아카데미",
+  "url": "https://www.wangzzang.com/",
+  "telephone": "+82-10-4075-1908",
+  "email": "ccadong2@gmail.com",
+  "address": [
+    {"@type": "PostalAddress", "addressCountry": "KR", "addressRegion": "경상북도", "addressLocality": "구미시", "streetAddress": "인동남길 38-1 1·2층"},
+    {"@type": "PostalAddress", "addressCountry": "KR", "addressRegion": "경상북도", "addressLocality": "칠곡군", "streetAddress": "북중리 10길 17"},
+    {"@type": "PostalAddress", "addressCountry": "KR", "addressRegion": "서울특별시", "addressLocality": "성북구", "streetAddress": "보문로13라길 14 2층"}
+  ],
+  "sameAs": [
+    "https://www.wangzzang.com/",
+    "https://www.instagram.com/wangzzang",
+    "https://www.instagram.com/wangzzang_school",
+    "https://www.instagram.com/wangzzang_gumi",
+    "https://www.instagram.com/pethealthcareacademy"
+  ]
+}
+</script>
+<style>
+:root{
+  --paper:#F6F2E9;
+  --paper-2:#FFFDF8;
+  --paper-3:#EFE9DC;
+  --ink:#0F294A;
+  --ink-2:#3F4E63;
+  --ink-3:#5F6B7B;
+  --navy:#0F294A;
+  --navy-2:#1B365D;
+  --navy-3:#0A1A2E;
+  --gold:#C9A24D;
+  --gold-2:#DCC07C;
+  --line:rgba(15,41,74,.14);
+  --line-2:rgba(15,41,74,.07);
+  --hero-bg:linear-gradient(158deg,#15375C 0%,#0F294A 46%,#0A1C33 100%);
+  --on-hero:#F5F0E4;
+  --on-hero-2:rgba(245,240,228,.74);
+  --on-hero-3:rgba(245,240,228,.46);
+  --nav-bg:rgba(246,242,233,.86);
+  --shadow:0 1px 2px rgba(15,41,74,.05),0 22px 44px -30px rgba(15,41,74,.5);
+  --f-display:"Hahmlet","Pretendard",serif;
+  --f-body:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --f-latin:"Bodoni Moda","Hahmlet",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#0A1523;
+    --paper-2:#102137;
+    --paper-3:#0D1B2D;
+    --ink:#EDE6D8;
+    --ink-2:#B7C1CD;
+    --ink-3:#8B97A6;
+    --navy:#0D2038;
+    --navy-2:#17304F;
+    --navy-3:#07121F;
+    --gold:#D8B66C;
+    --gold-2:#EBD8AB;
+    --line:rgba(233,222,196,.17);
+    --line-2:rgba(233,222,196,.08);
+    --hero-bg:linear-gradient(158deg,#14304F 0%,#0D2137 48%,#060F1B 100%);
+    --on-hero:#F3EDDF;
+    --on-hero-2:rgba(243,237,223,.75);
+    --on-hero-3:rgba(243,237,223,.45);
+    --nav-bg:rgba(10,21,35,.82);
+    --shadow:0 1px 2px rgba(0,0,0,.35),0 24px 46px -30px rgba(0,0,0,.85);
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--f-body);
+  font-size:16px;
+  line-height:1.72;
+  letter-spacing:-.006em;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+  padding-bottom:calc(20px + env(safe-area-inset-bottom));
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--f-display);font-weight:600;margin:0;line-height:1.34;letter-spacing:-.02em}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+
+/* ---------- shared bits ---------- */
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 22px}
+.eyebrow{
+  font-family:var(--f-latin);
+  font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;
+  color:var(--gold);font-weight:600;
+}
+.num{
+  font-family:var(--f-latin);
+  font-size:12px;letter-spacing:.16em;color:var(--gold);font-weight:600;
+}
+.rule{height:1px;background:var(--line);border:0;margin:0}
+.orn{display:flex;align-items:center;gap:14px;color:var(--gold)}
+.orn::before,.orn::after{content:"";height:1px;background:var(--line);flex:1}
+.orn span{width:6px;height:6px;background:var(--gold);transform:rotate(45deg);flex:none}
+
+/* ---------- header ---------- */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:var(--nav-bg);
+  -webkit-backdrop-filter:saturate(1.4) blur(16px);
+  backdrop-filter:saturate(1.4) blur(16px);
+  border-bottom:1px solid var(--line);
+  padding-top:env(safe-area-inset-top);
+}
+.topbar-in{
+  max-width:1120px;margin:0 auto;padding:9px 22px;
+  display:flex;align-items:center;gap:18px;
+}
+.brand{display:flex;align-items:center;gap:10px;min-width:0;flex:none}
+.brand img{width:34px;height:34px;border-radius:50%;flex:none}
+.brand b{
+  font-family:var(--f-display);font-weight:600;font-size:14.5px;letter-spacing:-.02em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.brand b i{font-family:var(--f-latin);font-style:normal;color:var(--gold);padding:0 1px}
+.nav{display:flex;gap:2px;overflow-x:auto;min-width:0;flex:1;
+  scrollbar-width:none;-ms-overflow-style:none;
+  -webkit-overflow-scrolling:touch;
+}
+.nav::-webkit-scrollbar{display:none}
+.nav a{
+  font-size:12.5px;font-weight:500;color:var(--ink-2);
+  padding:8px 10px;white-space:nowrap;border-radius:2px;
+  border-bottom:1px solid transparent;position:relative;
+}
+.nav a:hover{color:var(--ink)}
+.nav a[aria-current="true"]{color:var(--ink);border-bottom-color:var(--gold)}
+
+/* ---------- hero ---------- */
+.hero{
+  background:var(--hero-bg);color:var(--on-hero);
+  position:relative;overflow:hidden;
+  padding:clamp(46px,9vw,86px) 0 clamp(50px,8vw,84px);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 70% at 78% -10%,rgba(201,162,77,.24),transparent 62%);
+}
+.hero-frame{
+  position:absolute;inset:14px;border:1px solid rgba(201,162,77,.30);
+  pointer-events:none;z-index:2;
+}
+.hero-frame::after{content:"";position:absolute;inset:5px;border:1px solid rgba(201,162,77,.14)}
+.hero-in{position:relative;z-index:1;text-align:center}
+.hero img.mark{
+  width:108px;height:108px;margin:0 auto 26px;border-radius:50%;
+  box-shadow:0 0 0 1px rgba(201,162,77,.35),0 20px 50px -18px rgba(0,0,0,.7);
+}
+.hero .eyebrow{color:var(--gold-2)}
+.hero h1{
+  font-size:clamp(27px,5.6vw,44px);
+  margin:16px 0 0;color:#fff;font-weight:600;letter-spacing:-.035em;line-height:1.44;
+}
+.hero h1 em{font-style:normal;color:var(--gold-2)}
+.hero .lede{
+  margin:20px auto 0;max-width:44ch;color:var(--on-hero-2);
+  font-size:clamp(14px,3.4vw,15.5px);line-height:1.85;
+}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:28px 0 0}
+.chip{
+  font-size:12px;letter-spacing:.02em;color:var(--on-hero-2);
+  border:1px solid rgba(201,162,77,.32);padding:6px 13px;border-radius:100px;
+}
+.hero-meta{
+  margin:34px auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;
+  font-family:var(--f-latin);font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--on-hero-3);
+}
+
+/* ---------- section shell ---------- */
+.sec{padding:clamp(46px,8vw,84px) 0}
+.sec-head{max-width:640px}
+.sec-head .num{display:block;margin-bottom:12px}
+.sec-head h2{font-size:clamp(23px,4.6vw,32px)}
+.sec-head .en{
+  font-family:var(--f-latin);font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--ink-3);margin-top:12px;
+}
+.sec-head .desc{margin-top:16px;color:var(--ink-2);font-size:14.5px;line-height:1.85}
+
+/* ---------- about ---------- */
+.about-lead{
+  margin-top:30px;display:grid;gap:26px;grid-template-columns:1fr;
+}
+.quote{
+  border-left:2px solid var(--gold);padding:2px 0 2px 18px;
+  font-family:var(--f-display);font-size:clamp(17px,3.6vw,19px);line-height:1.8;
+  color:var(--ink);letter-spacing:-.025em;text-wrap:balance;
+}
+.pillars{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:34px}
+.pillar{
+  background:var(--paper-2);padding:24px 22px 26px;display:grid;gap:9px;
+  transition:background .25s ease;
+}
+.pillar:hover{background:var(--paper-3)}
+.pillar .k{
+  display:flex;align-items:baseline;gap:10px;
+  font-family:var(--f-latin);font-size:12px;letter-spacing:.16em;color:var(--gold);font-weight:600;
+}
+.pillar h3{font-size:19px}
+.pillar .role{
+  font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);
+  font-family:var(--f-latin);
+}
+.pillar p{color:var(--ink-2);font-size:13.8px;line-height:1.8}
+.pillar .go{
+  font-size:12.5px;color:var(--ink);margin-top:4px;display:inline-flex;align-items:center;gap:6px;
+  border-bottom:1px solid var(--line);padding-bottom:2px;width:max-content;
+}
+.pillar .go::after{content:"→";color:var(--gold);font-size:13px}
+
+/* ---------- org section ---------- */
+.org-grid{display:grid;gap:26px;grid-template-columns:1fr;margin-top:34px;align-items:start;min-width:0}
+.svc{display:grid;gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.svc li{
+  background:var(--paper);padding:16px 2px 17px;display:grid;grid-template-columns:26px 1fr;gap:0 12px;
+}
+.svc .i{font-family:var(--f-latin);font-size:11.5px;color:var(--gold);letter-spacing:.1em;padding-top:4px}
+.svc h3{font-size:16px;letter-spacing:-.02em}
+.svc p{grid-column:2;color:var(--ink-2);font-size:13.4px;line-height:1.75;margin-top:3px}
+
+.card-navy{
+  background:linear-gradient(170deg,var(--navy-2),var(--navy));
+  color:var(--on-hero);border-radius:2px;padding:26px 24px 24px;
+  border-top:2px solid var(--gold);box-shadow:var(--shadow);
+}
+.card-navy .eyebrow{color:var(--gold-2);font-size:10.5px}
+.card-navy h3{color:#fff;font-size:19px;margin-top:10px;letter-spacing:-.03em}
+.card-navy dl{margin:18px 0 0;display:grid;gap:0}
+.card-navy .row{
+  display:grid;grid-template-columns:62px 1fr;gap:10px;
+  padding:11px 0;border-top:1px solid rgba(245,240,228,.16);
+  font-size:13.4px;line-height:1.7;
+}
+.card-navy dt{color:var(--on-hero-3);font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding-top:2px;font-family:var(--f-latin)}
+.card-navy dd{margin:0;color:var(--on-hero)}
+.card-navy dd a{border-bottom:1px solid rgba(201,162,77,.5)}
+.card-navy dd a:hover{color:var(--gold-2)}
+.card-navy .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.btn-ghost{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1px solid rgba(201,162,77,.5);color:var(--on-hero);
+  padding:9px 15px;font-size:12.5px;border-radius:2px;transition:.2s;
+}
+.btn-ghost:hover{background:rgba(201,162,77,.14);border-color:var(--gold-2)}
+
+.note{
+  margin-top:22px;padding:15px 17px;background:var(--paper-3);
+  border-left:2px solid var(--gold);font-size:13px;line-height:1.8;color:var(--ink-2);
+}
+.note b{color:var(--ink);font-weight:600}
+
+.badge{
+  display:inline-flex;align-items:center;gap:7px;margin-top:18px;
+  font-size:11.5px;letter-spacing:.06em;color:var(--ink);
+  border:1px solid var(--line);background:var(--paper-2);
+  padding:6px 12px;border-radius:100px;
+}
+.badge::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+
+/* ---------- gallery ---------- */
+.gallery{display:grid;gap:26px;grid-template-columns:1fr;margin-top:34px}
+figure{margin:0}
+.shot{position:relative;overflow:hidden;background:var(--paper-3);border:1px solid var(--line)}
+.shot::after{content:"";position:absolute;inset:7px;border:1px solid rgba(255,255,255,.34);pointer-events:none}
+.shot img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+figure:hover .shot img{transform:scale(1.025)}
+figcaption{margin-top:13px;display:grid;gap:4px}
+figcaption .t{font-family:var(--f-display);font-size:15px;font-weight:600;letter-spacing:-.02em}
+figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);font-family:var(--f-latin)}
+
+/* ---------- ceo ---------- */
+.ceo{display:grid;gap:28px;grid-template-columns:1fr;margin-top:34px;align-items:start}
+.ceo-photo{border:1px solid var(--line);background:var(--paper-3);padding:10px}
+.ceo-photo img{width:100%;aspect-ratio:35/45;object-fit:cover;object-position:50% 18%}
+.ceo-name{font-family:var(--f-display);font-size:26px;font-weight:600;letter-spacing:-.02em}
+.ceo-name span{font-family:var(--f-latin);font-size:11px;letter-spacing:.22em;color:var(--gold);display:block;margin-bottom:6px;font-weight:600}
+.ceo-roles{margin-top:8px;font-size:13.5px;color:var(--ink-2);line-height:1.85}
+.cv{margin-top:26px}
+.cv h3{
+  font-family:var(--f-latin);font-size:10.5px;letter-spacing:.12em;
+  color:var(--ink-3);font-weight:600;padding-bottom:8px;border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:10px;
+}
+.cv h3 em{
+  font-style:normal;font-family:var(--f-body);font-size:10px;letter-spacing:.08em;
+  color:var(--gold);border:1px solid var(--line);padding:1px 7px;border-radius:100px;text-transform:none;
+}
+.cv ul{display:grid;gap:0}
+.cv li{
+  display:grid;grid-template-columns:1fr auto;gap:12px;
+  padding:10px 0;border-bottom:1px solid var(--line-2);font-size:13.6px;line-height:1.65;
+}
+.cv li .org{color:var(--ink)}
+.cv li .pos{color:var(--ink-3);font-size:12.5px;text-align:right;white-space:nowrap}
+.tag{
+  display:inline-block;vertical-align:1px;margin-left:7px;
+  font-family:var(--f-latin);font-size:9.5px;letter-spacing:.14em;
+  color:var(--gold);border:1px solid var(--line);border-radius:100px;padding:1px 6px;
+}
+.cv + .cv{margin-top:24px}
+
+/* ---------- contact ---------- */
+.contact{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.contact-grid{display:grid;gap:26px;grid-template-columns:1fr;margin-top:30px}
+.cbtn{
+  display:flex;align-items:center;gap:16px;
+  border:1px solid var(--line);background:var(--paper);
+  padding:16px 18px;transition:.2s;
+}
+.cbtn:hover{border-color:var(--gold);background:var(--paper-2);transform:translateY(-1px)}
+.cbtn .ic{
+  width:38px;height:38px;flex:none;border:1px solid var(--line);border-radius:50%;
+  display:grid;place-items:center;color:var(--gold);
+}
+.cbtn .ic svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.cbtn .lbl{font-family:var(--f-latin);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3)}
+.cbtn .val{font-size:14.5px;color:var(--ink);letter-spacing:-.01em;overflow-wrap:anywhere}
+.addrline{margin-top:24px;display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--ink-2)}
+.addrline .pin{color:var(--gold);flex:none;font-size:12px;padding-top:3px}
+
+/* ---------- footer ---------- */
+.foot{padding:40px 0 calc(44px + env(safe-area-inset-bottom));text-align:center}
+.foot .mark-sm{width:46px;height:46px;margin:0 auto 16px;border-radius:50%;opacity:.9}
+.foot .orgs{font-size:12px;color:var(--ink-2);line-height:2}
+.foot .orgs i{font-style:normal;color:var(--gold);padding:0 6px}
+.foot .fine{margin-top:14px;font-size:11px;letter-spacing:.06em;color:var(--ink-3)}
+.ask{
+  display:inline-flex;align-items:center;gap:9px;margin-top:26px;
+  border:1px solid var(--gold);color:var(--ink);
+  padding:12px 22px;font-size:13px;letter-spacing:.01em;border-radius:2px;
+  background:var(--paper-2);transition:.2s;
+}
+.ask:hover{background:var(--gold);color:#0A1A2E;border-color:var(--gold)}
+.ask svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.top-link{
+  display:inline-block;margin-top:22px;font-family:var(--f-latin);font-size:10px;letter-spacing:.24em;
+  color:var(--ink-3);text-transform:uppercase;
+}
+
+
+.lang-btn{
+  appearance:none;background:transparent;border:1px solid var(--line);color:var(--ink);
+  font-family:var(--f-latin);font-size:11px;letter-spacing:.14em;padding:5px 10px;
+  border-radius:999px;cursor:pointer;white-space:nowrap;transition:all .2s ease;order:2;
+}
+.lang-btn:hover,.lang-btn[data-lang="en"]{border-color:var(--gold);background:rgba(201,162,77,.14)}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  .shot img{transition:none}
+}
+
+/* ---------- wide ---------- */
+@media (min-width:760px){
+  .wrap{padding:0 34px}
+  .topbar-in{padding:10px 34px}
+  .brand img{width:38px;height:38px}
+  .brand b{font-size:15.5px}
+  .nav{justify-content:flex-end}
+  .nav a{padding:9px 14px;font-size:13px}
+  .about-lead{grid-template-columns:1fr;gap:20px}
+  .pillars{grid-template-columns:repeat(3,1fr)}
+  .pillar{padding:30px 26px 32px}
+  .org-grid{grid-template-columns:1.15fr .85fr;gap:38px}
+  .gallery{grid-template-columns:repeat(2,1fr);gap:32px}
+  .ceo{grid-template-columns:230px 1fr;gap:44px}
+  .contact-grid{grid-template-columns:repeat(3,1fr)}
+  .hero img.mark{width:124px;height:124px}
+  section{scroll-margin-top:70px}
+}
+@media (min-width:1000px){
+  .about-lead{grid-template-columns:1.1fr .9fr;gap:46px;align-items:start}
+  .ceo{grid-template-columns:262px 1fr}
+  .hero{padding:96px 0 92px}
+}
+@media (max-width:759px){
+  section{scroll-margin-top:104px}
+  .brand b{font-size:13px}
+  .topbar-in{gap:12px;padding:8px 18px 0;flex-wrap:wrap}
+  .nav{flex-basis:100%;margin:0 -18px;padding:0 18px 6px;order:3;
+    -webkit-mask-image:linear-gradient(to right,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
+    mask-image:linear-gradient(to right,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
+  }
+  .brand{order:1}
+  .ceo-photo{max-width:212px;margin:0 auto}
+  .hero-frame{inset:9px}
+  .hero-frame::after{inset:4px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top" aria-label="맨 위로">
+      <img src="./assets/logo-mark.png" alt="펫헬스케어아카데미 로고">
+      <b>왕짱 <i>×</i> 펫헬스케어아카데미</b>
+    </a>
+    <nav class="nav" aria-label="주요 섹션">
+      <a href="#about" data-t="nav_about">소개</a>
+      <a href="#wangzzang" data-t="nav_wangzzang">왕짱스쿨</a>
+      <a href="#academy" data-t="nav_academy">아카데미협회</a>
+      <a href="#public" data-t="nav_public">공익협회</a>
+      <a href="#contact" data-t="nav_contact">문의</a>
+    </nav>
+    <button type="button" class="lang-btn" id="langToggle" data-lang="ko" aria-label="Switch language">ENG</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-frame" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <img class="mark" src="./assets/logo-mark.png" alt="펫헬스케어아카데미 엠블럼">
+    <div class="eyebrow">Wangzzang &nbsp;×&nbsp; Pet Healthcare Academy</div>
+    <h1>반려동물과 사람이<br><em>함께 성장하는</em> 곳</h1>
+    <p class="lede">구미에서 반려견 훈련과 돌봄, 반려동물 전문교육, 그리고 동물을 통한 공익 활동을 이어가는 세 조직을 한자리에 모았습니다.</p>
+    <div class="chips">
+      <span class="chip">반려견 훈련 · 돌봄</span>
+      <span class="chip">전문교육 · 진로체험</span>
+      <span class="chip">동물매개 · 공익사업</span>
+    </div>
+    <div class="hero-meta">
+      <span>Est. 2018</span>
+      <span>Gumi, Gyeongbuk</span>
+      <span>3 Organizations</span>
+    </div>
+  </div>
+</section>
+
+<!-- 01 소개 -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="num">01</span>
+      <h2>세 조직, 하나의 방향</h2>
+      <div class="en">About the group</div>
+    </div>
+
+    <div class="about-lead rv">
+      <p class="quote">“현장에서 만난 반려견과 보호자의 하루가 교육이 되고, 그 교육이 다시 지역과 이웃에게 돌아가도록 이어가겠습니다.”</p>
+      <div class="sec-head" style="margin:0">
+        <p class="desc" style="margin-top:0">
+          왕짱반려견스쿨은 매일의 현장에서 반려견과 보호자를 만납니다. 펫헬스케어아카데미협회는 그 경험을 배움의 형태로 넓히고,
+          펫헬스케어아카데미공익협회는 그 배움이 필요한 곳으로 시선을 돌립니다.
+          훈련과 돌봄, 교육, 공익 — 서로 다른 세 가지 일을 같은 방향으로 이어가고 있습니다.
+        </p>
+      </div>
+    </div>
+
+    <div class="pillars rv">
+      <article class="pillar">
+        <div class="k"><span>01</span><span class="role">Field · 현장</span></div>
+        <h3>왕짱반려견스쿨</h3>
+        <p>유치원과 전문 훈련, 호텔, 그루밍, 24시 무인 수제간식. 반려견과 보호자가 매일 만나는 현장입니다.</p>
+        <a class="go" href="#wangzzang">자세히 보기</a>
+      </article>
+      <article class="pillar">
+        <div class="k"><span>02</span><span class="role">Education · 배움</span></div>
+        <h3>펫헬스케어아카데미협회</h3>
+        <p>반려동물 전문교육과 구미시 애니멀케어센터 시민교육, 학교 진로·직업체험을 운영합니다.</p>
+        <a class="go" href="#academy">자세히 보기</a>
+      </article>
+      <article class="pillar">
+        <div class="k"><span>03</span><span class="role">Public · 나눔</span></div>
+        <h3>펫헬스케어아카데미공익협회</h3>
+        <p>느린학습자와 발달장애인·특수교육대상자를 위한 동물교감, 유기동물과 동물복지 공익사업을 합니다.</p>
+        <a class="go" href="#public">자세히 보기</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 02 왕짱반려견스쿨 -->
+<section class="sec" id="wangzzang" style="background:var(--paper-3);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="num">02</span>
+      <h2>왕짱반려견스쿨</h2>
+      <div class="en">Wangzzang Pet School · since 2018.04</div>
+      <p class="desc">
+        경북 구미시 인동남길 38-1 1층 매장에서 반려견 유치원과 전문 훈련, 호텔, 그루밍, 24시간 무인 수제간식을 함께 운영합니다.
+        구미미래교육지구 마을학교 ‘반려꿈터’에서는 아이들의 진로체험도 진행합니다.
+      </p>
+    </div>
+
+    <div class="org-grid">
+      <ul class="svc rv">
+        <li><span class="i">01</span><h3>반려견 유치원</h3><p>반려견이 함께 어울리며 하루를 보내는 유치원 프로그램</p></li>
+        <li><span class="i">02</span><h3>전문 훈련</h3><p>보호자와 반려견이 함께 배우는 생활·전문 훈련</p></li>
+        <li><span class="i">03</span><h3>반려견 호텔</h3><p>보호자가 자리를 비운 동안의 돌봄</p></li>
+        <li><span class="i">04</span><h3>그루밍</h3><p>10:00 – 19:00 · 매주 목요일 정기휴무</p></li>
+        <li><span class="i">05</span><h3>수제간식 · 24시 무인매장</h3><p>신선한 원료로 직접 만든 수제간식 &amp; 용품 (매장 내 24시간 상시 판매)</p></li>
+        <li><span class="i">06</span><h3>‘반려꿈터’ 진로체험</h3><p>구미미래교육지구 마을학교 연계 진로체험</p></li>
+      </ul>
+
+      <aside class="card-navy rv">
+        <div class="eyebrow">Visit us</div>
+        <h3>매장 안내</h3>
+        <dl>
+          <div class="row">
+            <dt>유치원</dt>
+            <dd>경북 칠곡군 북중리 10길 17</dd>
+          </div>
+          <div class="row">
+            <dt>그루밍·간식</dt>
+            <dd>경북 구미시 인동남길 38-1 1층</dd>
+          </div>
+          <div class="row">
+            <dt>서울 지점</dt>
+            <dd>서울특별시 성북구 보문로13라길 14 2층</dd>
+          </div>
+          <div class="row">
+            <dt>전화</dt>
+            <dd><a href="tel:01040751908">010-4075-1908</a></dd>
+          </div>
+          <div class="row">
+            <dt>운영</dt>
+            <dd>그루밍 10:00 – 19:00 (목요일 정기휴무)<br>무인 수제간식 24시간</dd>
+          </div>
+          <div class="row">
+            <dt>인스타</dt>
+            <dd>
+              <a href="https://www.instagram.com/wangzzang" target="_blank" rel="noopener">@wangzzang</a> ·
+              <a href="https://www.instagram.com/wangzzang_school" target="_blank" rel="noopener">@wangzzang_school</a> ·
+              <a href="https://www.instagram.com/wangzzang_gumi" target="_blank" rel="noopener">@wangzzang_gumi</a>
+            </dd>
+          </div>
+        </dl>
+        <div class="acts">
+          <a class="btn-ghost" href="https://m.wangzzang.com/" target="_blank" rel="noopener">수제간식 몰</a>
+          <a class="btn-ghost" href="tel:01040751908">전화하기</a>
+          <a class="btn-ghost" href="https://www.instagram.com/wangzzang_school" target="_blank" rel="noopener">@wangzzang_school</a>
+        </div>
+      </aside>
+    </div>
+
+    <div class="pillars rv" style="margin-top:34px">
+      <article class="pillar">
+        <div class="k"><span>TREAT 01</span><span class="role">무방부제 100% · 온라인몰</span></div>
+        <h3>왕짱 수제간식 (본점 직제조)</h3>
+        <p>반건조 닭안심살져키·칠면조힘줄껌·사슴갈비뼈껌·오리말이·동결건조·수제쿠키·강아지 케익&amp;아이스크림·맛보기 10종까지. 서울 보문동 본점에서 첨가물 없이 정성껏 만듭니다.</p>
+        <a class="go" href="https://m.wangzzang.com/" target="_blank" rel="noopener">m.wangzzang.com 바로가기</a>
+      </article>
+      <article class="pillar">
+        <div class="k"><span>TREAT 02</span><span class="role">구미 24시 무인 · 로컬펫푸드</span></div>
+        <h3>24시 무인매장 &amp; 로컬 펫푸드</h3>
+        <p>구미 인동남길 38-1 1층 무인 매장에서 24시간 언제든 수제간식을 바로 만나실 수 있으며, 구미·경북 로컬 원물을 활용한 건강 펫푸드도 함께 연구·개발하고 있습니다.</p>
+        <a class="go" href="https://www.instagram.com/wangzzang" target="_blank" rel="noopener">@wangzzang 인스타 보기</a>
+      </article>
+      <article class="pillar">
+        <div class="k"><span>TREAT 03</span><span class="role">체험 · 클래스</span></div>
+        <h3>수제간식 만들기 교육</h3>
+        <p>보호자 원데이 클래스부터 학교 진로체험·직업체험까지, 반려견 영양과 위생을 배우며 직접 만들어 보는 실습을 운영합니다.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 03 아카데미협회 -->
+<section class="sec" id="academy">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="num">03</span>
+      <h2>펫헬스케어아카데미협회</h2>
+      <div class="en">Pet Healthcare Academy Association · 공동대표 강동훈 · 조재연</div>
+      <p class="desc">
+        반려동물 전문교육 조직입니다. 구미시 애니멀케어센터의 시민교육과 학교 진로·직업체험을 맡아,
+        반려동물을 이해하고 돌보는 기초를 가르칩니다.
+      </p>
+    </div>
+
+    <div class="org-grid">
+      <ul class="svc rv">
+        <li><span class="i">01</span><h3>반려동물 전문교육</h3><p>반려동물을 이해하고 돌보는 기초부터 실무까지 다루는 교육</p></li>
+        <li><span class="i">02</span><h3>구미시 애니멀케어센터 시민교육</h3><p>‘유기동물과 함께하는 시민교육’ 등 지역 시민을 위한 교육 진행</p></li>
+        <li><span class="i">03</span><h3>학교 진로 · 직업체험</h3><p>수료증 기반 기초교육 · 동물교감 · 수제간식 · CSP · CGC</p></li>
+      </ul>
+
+      <aside class="rv">
+        <div class="note">
+          <b>수료 과정으로 운영합니다.</b><br>
+          학교 연계 프로그램은 수료증을 발급하는 기초교육·직업체험 과정이며, 교육을 마친 학생에게는 수료증을 드립니다.
+        </div>
+        <div class="badge">경북 구미시 인동남길 38-1 2층 · <a href="https://www.instagram.com/pethealthcareacademy" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">@pethealthcareacademy</a></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 04 공익협회 -->
+<section class="sec" id="public" style="background:var(--paper-3);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="num">04</span>
+      <h2>펫헬스케어아카데미공익협회</h2>
+      <div class="en">Public Interest Association · 대표 강동훈</div>
+      <p class="desc">
+        동물과의 교감이 필요한 곳에 닿도록 하는 공익 조직입니다.
+        느린학습자와 발달장애인, 특수교육대상자를 위한 동물매개활동과 유기동물·동물복지 사업을 이어갑니다.
+      </p>
+    </div>
+
+    <div class="org-grid">
+      <ul class="svc rv">
+        <li><span class="i">01</span><h3>‘강아지와 함께 크는 우리’</h3><p>느린학습자를 위한 동물교감 프로그램</p></li>
+        <li><span class="i">02</span><h3>동물매개활동</h3><p>발달장애인 · 특수교육대상자와 함께하는 활동</p></li>
+        <li><span class="i">03</span><h3>유기동물 · 동물복지</h3><p>유기동물 구조·보호와 동물복지를 위한 공익사업</p></li>
+      </ul>
+
+      <aside class="rv">
+        <div class="note">
+          <b>지역과 함께하는 공익사업</b><br>
+          동물매개활동과 유기동물 보호 활동을 지역 학교·기관과 함께 이어가고 있습니다.
+        </div>
+        <div class="badge">경북 구미시 인동남길 38-1 1층 · 사회적기업 진입 준비 중</div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 05 활동 현장 -->
+<section class="sec" id="field">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="num">05</span>
+      <h2>활동 현장</h2>
+      <div class="en">Field notes</div>
+    </div>
+
+    <div class="gallery">
+      <figure class="rv">
+        <div class="shot"><img src="./assets/activity-edu.jpg" alt="유기동물과 함께하는 시민교육 현장" loading="lazy"></div>
+        <figcaption>
+          <span class="t">유기동물과 함께하는 시민교육</span>
+          <span class="m">2026.12.10 · 구미시 애니멀케어센터</span>
+        </figcaption>
+      </figure>
+      <figure class="rv">
+        <div class="shot"><img src="./assets/activity-wellness.jpg" alt="농촌 웰니스 힐링여행 현장" loading="lazy"></div>
+        <figcaption>
+          <span class="t">농촌 웰니스 힐링여행</span>
+          <span class="m">산동고 × 누리44 · 농업치유 프로그램</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 06 대표 -->
+<section class="sec" id="ceo" style="background:var(--paper-3);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="num">06</span>
+      <h2>대표 소개</h2>
+      <div class="en">Representative</div>
+    </div>
+
+    <div class="ceo">
+      <div class="ceo-photo rv"><img src="./assets/ceo-kang.jpg" alt="강동훈 대표 증명사진" loading="lazy"></div>
+      <div class="rv">
+        <div class="ceo-name"><span>Kang Donghun</span>강동훈</div>
+        <p class="ceo-roles">
+          왕짱반려견스쿨 대표 · 펫헬스케어아카데미협회 공동대표 · 펫헬스케어아카데미공익협회 대표
+        </p>
+
+        <div class="cv">
+          <h3>현직 <em>Current</em></h3>
+          <ul>
+            <li><span class="org">왕짱반려견스쿨</span><span class="pos">대표</span></li>
+            <li><span class="org">펫헬스케어아카데미협회</span><span class="pos">공동대표</span></li>
+            <li><span class="org">펫헬스케어아카데미공익협회</span><span class="pos">대표</span></li>
+            <li><span class="org">한국애견연맹</span><span class="pos">사회공헌위원회 위원</span></li>
+            <li><span class="org">구미시 소상공인연합회</span><span class="pos">이사</span></li>
+            <li><span class="org">한국기업인증원</span><span class="pos">대구·경북지사장</span></li>
+            <li><span class="org">온누리사회적협동조합</span><span class="pos">이사</span></li>
+            <li><span class="org">에코독 가디언즈</span><span class="pos">경북 총괄</span></li>
+          </ul>
+        </div>
+
+        <div class="cv">
+          <h3>전직 <em>Former</em></h3>
+          <ul>
+            <li><span class="org">전 구미대학교 반려동물케어과 초빙교수<span class="tag">전직</span></span><span class="pos">2024 – 2026.02</span></li>
+          </ul>
+        </div>
+
+        <div class="cv">
+          <h3>학력 <em>Education</em></h3>
+          <ul>
+            <li><span class="org">경기대학교 동물매개자연치유 석사</span><span class="pos">&nbsp;</span></li>
+            <li><span class="org">사회복지학 학사</span><span class="pos">&nbsp;</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 문의 -->
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="num">07</span>
+      <h2>문의</h2>
+      <div class="en">Contact</div>
+      <p class="desc">훈련·돌봄 상담, 교육과 진로체험, 공익사업 협력 문의는 전화나 이메일로 연락 주세요.</p>
+    </div>
+
+    <div class="contact-grid">
+      <a class="cbtn rv" href="tel:01040751908">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h3l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+        <span><span class="lbl">Phone</span><br><span class="val">010-4075-1908</span></span>
+      </a>
+      <a class="cbtn rv" href="prompt:통합 홈페이지 문의 이메일(ccadong2@gmail.com)로 보낼 메일 작성을 도와줘.">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg></span>
+        <span><span class="lbl">E-mail</span><br><span class="val">ccadong2@gmail.com</span></span>
+      </a>
+      <a class="cbtn rv" href="https://m.wangzzang.com/" target="_blank" rel="noopener">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 7h12l-1 12H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></span>
+        <span><span class="lbl">Online Shop</span><br><span class="val">m.wangzzang.com</span></span>
+      </a>
+      <a class="cbtn rv" href="https://www.instagram.com/wangzzang" target="_blank" rel="noopener">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.9" r=".9" fill="currentColor" stroke="none"/></svg></span>
+        <span><span class="lbl">Instagram · 수제간식</span><br><span class="val">@wangzzang</span></span>
+      </a>
+      <a class="cbtn rv" href="https://www.instagram.com/wangzzang_school" target="_blank" rel="noopener">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.9" r=".9" fill="currentColor" stroke="none"/></svg></span>
+        <span><span class="lbl">Instagram · 스쿨</span><br><span class="val">@wangzzang_school</span></span>
+      </a>
+      <a class="cbtn rv" href="https://www.instagram.com/wangzzang_gumi" target="_blank" rel="noopener">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.9" r=".9" fill="currentColor" stroke="none"/></svg></span>
+        <span><span class="lbl">Instagram · 구미</span><br><span class="val">@wangzzang_gumi</span></span>
+      </a>
+      <a class="cbtn rv" href="https://www.instagram.com/pethealthcareacademy" target="_blank" rel="noopener">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.9" r=".9" fill="currentColor" stroke="none"/></svg></span>
+        <span><span class="lbl">Instagram · 아카데미</span><br><span class="val">@pethealthcareacademy</span></span>
+      </a>
+    </div>
+
+    <div class="addrline rv" style="flex-direction:column;gap:8px;text-align:center">
+      <div><span class="pin">◆</span> <b>왕짱애견유치원</b> 경북 칠곡군 북중리 10길 17 &nbsp;·&nbsp; <b>왕짱(서울)</b> 서울특별시 성북구 보문로13라길 14 2층</div>
+      <div><span class="pin">◆</span> <b>왕짱그루밍·공익협회</b> 경북 구미시 인동남길 38-1 1층 &nbsp;·&nbsp; <b>아카데미협회</b> 2층</div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <img class="mark-sm" src="./assets/logo-mark.png" alt="" aria-hidden="true">
+    <div class="orgs">
+      왕짱반려견스쿨 <i>·</i> 펫헬스케어아카데미협회 <i>·</i> 펫헬스케어아카데미공익협회
+    </div>
+    <div class="fine">칠곡 북중리 10길 17 · 구미 인동남길 38-1 1·2층 · 서울 성북구 보문로13라길 14 2층 &nbsp;|&nbsp; 010-4075-1908</div>
+    <div class="fine" style="margin-top:6px">© 2026 Wangzzang · Pet Healthcare Academy</div>
+
+    <a class="ask" href="prompt:통합 홈페이지에서 수정하고 싶은 부분 알려드릴게요.">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4l10-10a2.8 2.8 0 0 0-4-4L4 16v4z"/><path d="m13.5 6.5 4 4"/></svg>
+      수정·내용 추가 요청하기
+    </a>
+    <div><a class="top-link" href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var ids = links.map(function(a){ return a.getAttribute('href').slice(1); });
+  var secs = ids.map(function(id){ return document.getElementById(id); }).filter(Boolean);
+
+  function setActive(id){
+    links.forEach(function(a){
+      if(a.getAttribute('href') === '#' + id){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ setActive(e.target.id); }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    secs.forEach(function(s){ io.observe(s); });
+
+    var rvs = document.querySelectorAll('.rv');
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      rvs.forEach(function(el){ el.classList.add('on'); });
+    } else {
+      var ro = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting){ e.target.classList.add('on'); ro.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
+      rvs.forEach(function(el){ ro.observe(el); });
+    }
+  } else {
+    document.querySelectorAll('.rv').forEach(function(el){ el.classList.add('on'); });
+  }
+})();
+</script>
+<script>
+(function(){
+  var btn = document.getElementById('langToggle');
+  if(!btn) return;
+  var originals = new WeakMap();
+  // Text-replacement dictionary for clean KO <-> EN toggle
+  var dict = [
+    ['왕짱 <i>×</i> 펫헬스케어아카데미', 'WANGZZANG <i>×</i> Pet Healthcare Academy', true],
+    ['소개', 'About'],
+    ['왕짱스쿨', 'Wangzzang'],
+    ['아카데미협회', 'Academy'],
+    ['공익협회', 'Public Assoc.'],
+    ['문의', 'Contact'],
+    ['반려동물과 사람이<br><em>함께 성장하는</em> 곳', 'Where Pets and People<br><em>Grow Together</em>', true],
+    ['구미에서 반려견 훈련과 돌봄, 반려동물 전문교육, 그리고 동물을 통한 공익 활동을 이어가는 세 조직을 한자리에 모았습니다.', 'Three organizations in Gumi & Seoul united in dog care, handmade treats, professional education, and animal-assisted public welfare.'],
+    ['반려견 훈련 · 돌봄', 'Dog Training & Care'],
+    ['전문교육 · 진로체험', 'Education & Career Exp.'],
+    ['동물매개 · 공익사업', 'Animal-Assisted Welfare'],
+    ['세 조직, 하나의 방향', 'Three Organizations, One Vision'],
+    ['“현장에서 만난 반려견과 보호자의 하루가 교육이 되고, 그 교육이 다시 지역과 이웃에게 돌아가도록 이어가겠습니다.”', '“Every day shared with dogs and guardians in the field becomes education—and that education flows back to our local community.”'],
+    ['왕짱반려견스쿨은 매일의 현장에서 반려견과 보호자를 만납니다. 펫헬스케어아카데미협회는 그 경험을 배움의 형태로 넓히고, 펫헬스케어아카데미공익협회는 그 배움이 필요한 곳으로 시선을 돌립니다. 훈련과 돌봄, 교육, 공익 — 서로 다른 세 가지 일을 같은 방향으로 이어가고 있습니다.', 'Wangzzang Pet School meets dogs and guardians in daily life. Pet Healthcare Academy Association expands that experience into structured education, while the Public Interest Association brings animal-assisted care to those who need it most.'],
+    ['유치원과 전문 훈련, 호텔, 그루밍, 24시 무인 수제간식. 반려견과 보호자가 매일 만나는 현장입니다.', 'Dog kindergarten, training, hotel, grooming, and 24-hour unmanned handmade treats.'],
+    ['반려동물 전문교육과 구미시 애니멀케어센터 시민교육, 학교 진로·직업체험을 운영합니다.', 'Professional pet education, Gumi Animal Care Center citizen courses, and school career programs.'],
+    ['느린학습자와 발달장애인·특수교육대상자를 위한 동물교감, 유기동물과 동물복지 공익사업을 합니다.', 'Animal-assisted programs for slow learners and people with disabilities, plus stray animal welfare.'],
+    ['자세히 보기', 'Learn more'],
+    ['왕짱반려견스쿨', 'Wangzzang Pet School'],
+    ['경북 구미시 인동남길 38-1 1층 매장에서 반려견 유치원과 전문 훈련, 호텔, 그루밍, 24시간 무인 수제간식을 함께 운영합니다. 구미미래교육지구 마을학교 ‘반려꿈터’에서는 아이들의 진로체험도 진행합니다.', 'Operating dog kindergarten, professional training, hotel, grooming, and 24/7 handmade treats in Gumi, Chilgok, and Seoul, along with the Banryeokkumteo youth career program.'],
+    ['반려견 유치원', 'Dog Kindergarten'],
+    ['반려견이 함께 어울리며 하루를 보내는 유치원 프로그램', 'Structured daytime socialization and care program for dogs'],
+    ['전문 훈련', 'Professional Training'],
+    ['보호자와 반려견이 함께 배우는 생활·전문 훈련', 'Obedience, behavioral manners, and guardian-dog coaching'],
+    ['반려견 호텔', 'Dog Hotel'],
+    ['보호자가 자리를 비운 동안의 돌봄', 'Safe, comfortable boarding care while guardians are away'],
+    ['그루밍', 'Grooming'],
+    ['10:00 – 19:00 · 매주 목요일 정기휴무', '10:00 – 19:00 · Closed on Thursdays'],
+    ['수제간식 · 24시 무인매장', 'Handmade Treats · 24H Unmanned Store'],
+    ['신선한 원료로 직접 만든 수제간식 &amp; 용품 (매장 내 24시간 상시 판매)', 'Additive-free handmade dog treats & supplies available 24/7'],
+    ['‘반려꿈터’ 진로체험', 'Youth Career Experience'],
+    ['구미미래교육지구 마을학교 연계 진로체험', 'Hands-on pet career program with Gumi Future Education District'],
+    ['매장 안내', 'Locations & Info'],
+    ['유치원', 'Kindergarten'],
+    ['그루밍·간식', 'Grooming & Treats'],
+    ['서울 지점', 'Seoul Branch'],
+    ['전화', 'Phone'],
+    ['운영', 'Hours'],
+    ['그루밍 10:00 – 19:00 (목요일 정기휴무)<br>무인 수제간식 24시간', 'Grooming 10:00 – 19:00 (Closed Thu)<br>Unmanned Treats Store 24/7', true],
+    ['인스타', 'Instagram'],
+    ['수제간식 몰', 'Treats Shop'],
+    ['전화하기', 'Call Now'],
+    ['왕짱 수제간식 (본점 직제조)', 'Wangzzang Handmade Treats (Seoul Kitchen)'],
+    ['반건조 닭안심살져키·칠면조힘줄껌·사슴갈비뼈껌·오리말이·동결건조·수제쿠키·강아지 케익&amp;아이스크림·맛보기 10종까지. 서울 보문동 본점에서 첨가물 없이 정성껏 만듭니다.', 'Chicken breast jerky, turkey tendon, deer rib chews, freeze-dried snacks, cookies, pet cakes & ice cream — 100% additive-free from our Seoul Bomun-dong kitchen.'],
+    ['m.wangzzang.com 바로가기', 'Visit m.wangzzang.com'],
+    ['24시 무인매장 &amp; 로컬 펫푸드', '24H Unmanned Store & Local Pet Food'],
+    ['구미 인동남길 38-1 1층 무인 매장에서 24시간 언제든 수제간식을 바로 만나실 수 있으며, 구미·경북 로컬 원물을 활용한 건강 펫푸드도 함께 연구·개발하고 있습니다.', 'Available 24/7 at our Gumi Indong unmanned shop, alongside ongoing R&D on healthy pet food made with local Gyeongbuk ingredients.'],
+    ['@wangzzang 인스타 보기', 'View @wangzzang'],
+    ['수제간식 만들기 교육', 'Handmade Treat Workshops'],
+    ['보호자 원데이 클래스부터 학교 진로체험·직업체험까지, 반려견 영양과 위생을 배우며 직접 만들어 보는 실습을 운영합니다.', 'Hands-on workshops on canine nutrition and hygiene for pet guardians and school career classes.'],
+    ['펫헬스케어아카데미협회', 'Pet Healthcare Academy Association'],
+    ['반려동물 전문교육 조직입니다. 구미시 애니멀케어센터의 시민교육과 학교 진로·직업체험을 맡아, 반려동물을 이해하고 돌보는 기초를 가르칩니다.', 'A professional pet education association leading citizen courses at Gumi Animal Care Center and career programs for schools.'],
+    ['반려동물 전문교육', 'Professional Pet Education'],
+    ['반려동물을 이해하고 돌보는 기초부터 실무까지 다루는 교육', 'Foundational to practical training on understanding and caring for companion animals'],
+    ['구미시 애니멀케어센터 시민교육', 'Gumi Animal Care Center Citizen Class'],
+    ['‘유기동물과 함께하는 시민교육’ 등 지역 시민을 위한 교육 진행', 'Community classes including “Happy Pet Culture with Rescued Animals”'],
+    ['학교 진로 · 직업체험', 'School Career & Job Experience'],
+    ['수료증 기반 기초교육 · 동물교감 · 수제간식 · CSP · CGC', 'Certificate-based foundation courses: interaction, handmade treats, CSP & CGC'],
+    ['수료 과정으로 운영합니다.', 'Certificate of Completion Program'],
+    ['학교 연계 프로그램은 수료증을 발급하는 기초교육·직업체험 과정이며, 교육을 마친 학생에게는 수료증을 드립니다.', 'School-linked programs are foundational career experiences that award an official certificate of completion.'],
+    ['펫헬스케어아카데미공익협회', 'Pet Healthcare Academy Public Interest Assoc.'],
+    ['동물과의 교감이 필요한 곳에 닿도록 하는 공익 조직입니다. 느린학습자와 발달장애인, 특수교육대상자를 위한 동물매개활동과 유기동물·동물복지 사업을 이어갑니다.', 'A public-interest organization bringing animal-assisted care to slow learners and people with developmental disabilities, alongside stray animal rescue and welfare.'],
+    ['‘강아지와 함께 크는 우리’', '“Growing Together with Dogs”'],
+    ['느린학습자를 위한 동물교감 프로그램', 'Animal-assisted reading and emotional support program for slow learners'],
+    ['동물매개활동', 'Animal-Assisted Activities'],
+    ['발달장애인 · 특수교육대상자와 함께하는 활동', 'Tailored sessions with people with developmental disabilities and special-ed students'],
+    ['유기동물 · 동물복지', 'Stray Animal Rescue & Welfare'],
+    ['유기동물 구조·보호와 동물복지를 위한 공익사업', 'Public welfare initiatives for stray animal rescue, shelter support, and responsible pet culture'],
+    ['지역과 함께하는 공익사업', 'Community Public Welfare'],
+    ['동물매개활동과 유기동물 보호 활동을 지역 학교·기관과 함께 이어가고 있습니다.', 'Partnering with local schools and institutions for animal-assisted welfare and rescue efforts.'],
+    ['활동 현장', 'Field Notes'],
+    ['유기동물과 함께하는 시민교육', 'Citizen Education with Rescued Animals'],
+    ['2026.12.10 · 구미시 애니멀케어센터', '2026.12.10 · Gumi Animal Care Center'],
+    ['농촌 웰니스 힐링여행', 'Rural Wellness Healing Walk'],
+    ['산동고 × 누리44 · 농업치유 프로그램', 'Sandong High School × Nuri44 · Agro-Healing Program'],
+    ['대표 소개', 'Representative'],
+    ['강동훈', 'Kang Donghun'],
+    ['왕짱반려견스쿨 대표 · 펫헬스케어아카데미협회 공동대표 · 펫헬스케어아카데미공익협회 대표', 'CEO, Wangzzang Pet School · Co-Representative, Pet Healthcare Academy Assoc. · Representative, Public Interest Assoc.'],
+    ['현직 <em>Current</em>', 'Current Positions', true],
+    ['전직 <em>Former</em>', 'Former Position', true],
+    ['학력 <em>Education</em>', 'Education', true],
+    ['전 구미대학교 반려동물케어과 초빙교수<span class="tag">전직</span>', 'Former Visiting Professor, Dept. of Companion Animal Care, Gumi Univ.<span class="tag">Former</span>', true],
+    ['경기대학교 동물매개자연치유 석사', 'M.A. in Animal-Assisted Nature Healing, Kyonggi University'],
+    ['사회복지학 학사', 'B.A. in Social Welfare'],
+    ['훈련·돌봄 상담, 교육과 진로체험, 공익사업 협력 문의는 전화나 이메일로 연락 주세요.', 'For dog care, handmade treats, educational programs, or public partnerships, reach out by phone, email, or social channels.'],
+    ['수정·내용 추가 요청하기', 'Request Page Edit']
+  ];
+
+  // Build map from normalized text -> [ko, en, isHtml]
+  var selectors = 'header b, .nav a, .hero h1, .hero .lede, .chips .chip, .sec-head h2, .sec-head .desc, .about-lead .quote, .pillar h3, .pillar p, .pillar .go, .svc h3, .svc p, .card-navy h3, .card-navy dt, .card-navy .acts a, aside .note b, aside .note, .gallery figcaption .t, .gallery figcaption .m, .ceo-name, .ceo-roles, .cv h3, .cv .org, .foot .ask';
+  var nodes = [];
+  document.querySelectorAll(selectors).forEach(function(el){
+    var rawHtml = el.innerHTML.replace(/\s+/g,' ').trim();
+    var rawText = el.textContent.replace(/\s+/g,' ').trim();
+    for(var i=0;i<dict.length;i++){
+      var ko = dict[i][0], en = dict[i][1], isH = !!dict[i][2];
+      if((isH && rawHtml === ko) || (!isH && rawText === ko)){
+        nodes.push({el:el, ko:el.innerHTML, en:en, isH:isH});
+        break;
+      }
+    }
+  });
+
+  function applyLang(lang){
+    nodes.forEach(function(n){
+      if(lang === 'en'){
+        if(n.isH) n.el.innerHTML = n.en;
+        else n.el.textContent = n.en;
+      } else {
+        n.el.innerHTML = n.ko;
+      }
+    });
+    document.documentElement.lang = lang;
+    btn.setAttribute('data-lang', lang);
+    btn.textContent = (lang === 'en') ? 'KOR' : 'ENG';
+    try{ sessionStorage.setItem('wz_lang', lang); }catch(e){}
+  }
+
+  btn.addEventListener('click', function(){
+    var cur = btn.getAttribute('data-lang') || 'ko';
+    applyLang(cur === 'ko' ? 'en' : 'ko');
+  });
+
+  try{
+    if(sessionStorage.getItem('wz_lang') === 'en'){ applyLang('en'); }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
