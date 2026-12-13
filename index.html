@@ -426,6 +426,7 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
 .archive-item[hidden]{display:none}
 .archive-item .im{position:relative}
 .archive-item .im.tall img{aspect-ratio:3/4}
+.archive-item .im.fit img{aspect-ratio:auto;object-fit:contain;background:#fff}
 .archive-item figcaption .d{display:block;font-size:11.6px;line-height:1.5;color:var(--ink-2)}
 .hero .hero-body{margin:16px auto 0;max-width:56ch;color:var(--on-hero-3);font-size:clamp(12.6px,3.1vw,13.6px);line-height:1.9}
 .hero-tag{margin:18px auto 0;font-family:var(--f-display);font-size:clamp(13.5px,3.4vw,15px);color:var(--gold-2);letter-spacing:-.01em}
@@ -678,7 +679,7 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
 
     <div class="sub rv">
       <div class="sub-h"><span class="lab">Community School</span><h3 data-en="Gumi Future Education District Community School 「Banryeokkumteo · Nol-teo」">구미미래교육지구 마을학교 「반려꿈터 · 삶을 짓는 놀-터」</h3></div>
-      <p class="d" data-en="This community-school career program was run with the Gumi Future Education Support Center. Children touched and cared for dogs to learn respect for life and responsibility in 「Nol-teo」, with Wangzzang School as the operating organization.">구미미래교육지원센터와 함께 운영한 마을학교 진로체험입니다. 아이들이 반려견을 만지고 돌보며 생명존중과 책임감을 배우는 「삶을 짓는 놀-터」로, 왕짱스쿨이 운영단체로 참여했습니다.</p>
+      <p class="d" data-en="This community-school career program has been run with the Gumi Future Education Support Center in 2025 and 2026. Children touched and cared for dogs to learn respect for life and responsibility in 「Nol-teo」, with Wangzzang School as the operating organization. At the 2025 sharing day 「Wait, Bomchun」, Wangzzang School received the Life-Love Award.">2025·2026년 구미미래교육지원센터와 함께 운영한 마을학교 진로체험입니다. 아이들이 반려견을 만지고 돌보며 생명존중과 책임감을 배우는 「삶을 짓는 놀-터」로, 왕짱스쿨이 운영단체로 참여했습니다. 2025 성과공유회 「기다려, 봄춘」에서는 왕짱스쿨이 생명사랑 따듯품 상을 받았습니다.</p>
       <div class="ph">
         <figure><div class="im"><img src="assets/dreamteo-2025-1.jpg" alt="반려꿈터 진로체험 단체사진 1" loading="lazy"><span class="privacy" data-en="Student faces blurred">학생 얼굴 모자이크</span></div><figcaption><b data-en="Banryeokkumteo program, group 1">반려꿈터 진로체험 단체 (1)</b><span data-en="Gumi Future Education Support Center × Wangzzang School">구미미래교육지원센터 × 왕짱스쿨</span></figcaption></figure>
         <figure><div class="im"><img src="assets/dreamteo-2025-2.jpg" alt="반려꿈터 진로체험 단체사진 2" loading="lazy"><span class="privacy" data-en="Student faces blurred">학생 얼굴 모자이크</span></div><figcaption><b data-en="Banryeokkumteo program, group 2">반려꿈터 진로체험 단체 (2)</b><span data-en="Gumi Future Education Support Center × Wangzzang School">구미미래교육지원센터 × 왕짱스쿨</span></figcaption></figure>
@@ -990,10 +991,10 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
       <p class="desc" data-en="Field records of the three organizations, sorted by business. Use the tabs to see one business at a time.">왕짱반려견스쿨 · 펫헬스케어아카데미협회 · 펫헬스케어아카데미공익협회의 사업별 기록입니다. 탭으로 한 사업의 사진만 모아 볼 수 있습니다.</p>
     </div>
     <div class="filters" role="group" aria-label="사업별 필터">
-      <button type="button" data-filter="all" aria-pressed="true" data-en="All (30)">전체 30</button>
-      <button type="button" data-filter="wangzzang" aria-pressed="false" data-en="Wangzzang (21)">왕짱반려견스쿨 21</button>
-      <button type="button" data-filter="academy" aria-pressed="false" data-en="Academy (5)">아카데미협회 5</button>
-      <button type="button" data-filter="public" aria-pressed="false" data-en="Public (4)">공익협회 4</button>
+      <button type="button" data-filter="all" aria-pressed="true" data-en="All (50)">전체 50</button>
+      <button type="button" data-filter="wangzzang" aria-pressed="false" data-en="Wangzzang (31)">왕짱반려견스쿨 31</button>
+      <button type="button" data-filter="academy" aria-pressed="false" data-en="Academy (12)">아카데미협회 12</button>
+      <button type="button" data-filter="public" aria-pressed="false" data-en="Public (7)">공익협회 7</button>
     </div>
     <div class="archive-grid rv" id="agrid">
         <figure class="archive-item" data-org="wangzzang">
@@ -1053,6 +1054,46 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
           <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="2025 Community School 「Nol-teo」">2025 마을학교 「삶을 짓는 놀-터」</b><span class="d" data-en="Operated by Wangzzang · student faces blurred">반려꿈터 운영단체 왕짱스쿨 · 학생 얼굴 모자이크</span></figcaption>
         </figure>
         <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/banryeokkumteo-award.jpg" alt="2025 구미미래교육지구 성과공유회 생명사랑 따듯품 상 시상" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="2025 Sharing Day award ceremony">2025 성과공유회 「기다려, 봄춘」 시상</b><span class="d" data-en="Wangzzang School Life-Love Award · student faces blurred">왕짱스쿨 생명사랑 따듯품 상 · 학생 얼굴 모자이크</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/banryeokkumteo-group-2025.jpg" alt="2025 구미미래교육지구 성과공유회 전체 단체사진" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="2025 Sharing Day group photo">2025 성과공유회 전체 단체</b><span class="d" data-en="Gumi Future Education District sharing day · faces blurred">구미미래교육지구 마을학교 성과공유회 · 참석자 얼굴 모자이크</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/banryeokkumteo-exhibit.jpg" alt="성과공유회 반려꿈터 전시 부스" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Banryeokkumteo exhibition booth">반려꿈터 전시 부스</b><span class="d" data-en="Exhibition at the 「Wait, Bomchun」 sharing day">「기다려, 봄춘」 성과공유회 전시 · 마을학교 홍보물</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im tall"><img src="assets/banryeokkumteo-brochure.jpg" alt="반려꿈터 안내 리플릿 (2025 마을학교)" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Banryeokkumteo leaflet (2025)">반려꿈터 안내 리플릿</b><span class="d" data-en="2025.06.10–11.27 · produced when the Gupyeong-dong branch operated (now closed) · student faces in the printed photo blurred">2025.06.10~11.27 · 제작 당시 구평동점 기준(현재 운영 종료) · 인쇄 사진 속 학생 얼굴 모자이크</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/banryeokkumteo-notes.jpg" alt="성과공유회에 전시된 아이들 소감 포스트잇" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Students\u2019 notes on display">아이들 소감 포스트잇</b><span class="d" data-en="Notes and drawings left by students at the sharing day">성과공유회 전시 · 아이들이 남긴 소감과 그림</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/gumi-future-2025-talk.jpg" alt="2025 구미미래교육지구 성과공유회 발표" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="2025 Gumi Future Education District presentation">2025 구미미래교육지구 발표</b><span class="d" data-en="Stage presentation at the sharing day">성과공유회 단상 발표</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/childcare-agility.jpg" alt="어린이집 동물교감 어질리티 체험" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Kindergarten class with agility course">어린이집 동물교감 · 어질리티 체험</b><span class="d" data-en="Komangse daycare · child\u2019s face blurred">꼬망쎄 어린이집 · 아동 얼굴 모자이크</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im tall"><img src="assets/childcare-outdoor-therapy.jpg" alt="유아 야외 동물교감 (활동견 라떼)" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Outdoor session with Latte">유아 야외 동물교감 (라떼)</b><span class="d" data-en="Outdoor class with our working dog · child\u2019s face blurred">활동견 라떼와 함께한 야외 수업 · 아동 얼굴 모자이크</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im tall"><img src="assets/childcare-stethoscope.jpg" alt="유아 청진기 동물교감 (라떼 심장 소리)" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Listening to a heartbeat">유아 청진기 동물교감 (라떼)</b><span class="d" data-en="Listening to a dog\u2019s heartbeat · child\u2019s face blurred">반려견 심장 소리 듣기 · 아동 얼굴 모자이크</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/childcare-group.jpg" alt="어린이집·유치원 단체 동물교감 (라떼·비숑)" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Group animal-assisted class">어린이집·유치원 단체 동물교감</b><span class="d" data-en="Group session with Latte and a bichon · children\u2019s faces blurred">라떼·비숑과 함께한 단체 수업 · 아동 얼굴 모자이크</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
           <div class="im"><img src="assets/gn-bankhar-cover.jpg" alt="「방카르 이야기」 캠페인 표지" loading="lazy"></div>
           <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Bankhar Story campaign cover">「방카르 이야기」 캠페인 표지</b><span class="d" data-en="Wangzzang School × Good Neighbors Gyeongbuk">왕짱스쿨 × 굿네이버스 경북사업본부</span></figcaption>
         </figure>
@@ -1093,12 +1134,40 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
           <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="Gyeongbuk Fire Academy lecture">경상북도소방학교 특강</b><span class="d" data-en="「Responding to dog capture for firefighters」">「소방대원을 위한 개 포획 대응전략」</span></figcaption>
         </figure>
         <figure class="archive-item" data-org="academy">
+          <div class="im"><img src="assets/rise-2025-banner.jpg" alt="2025 대구광역시 RISE 반려동물 에티켓 교육과정 현수막" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="2025 Daegu RISE pet etiquette course">2025 대구광역시 RISE 반려동물 에티켓 교육과정</b><span class="d" data-en="Yeungnam University College training ground · 2026.01.13–02.05">영남이공대 사회관 동물훈련장&amp;놀이터 · 2026.01.13~02.05</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="academy">
+          <div class="im"><img src="assets/rise-2025-lecture.jpg" alt="RISE 반려동물 에티켓 교육과정 강의" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="RISE course lecture">RISE 반려동물 에티켓 교육과정 강의</b><span class="d" data-en="Socialization and CGC theory">사회화·CGC 이론 강의</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="academy">
+          <div class="im"><img src="assets/rise-2025-practice.jpg" alt="RISE 반려동물 에티켓 교육과정 실습" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="RISE course practice">RISE 반려동물 에티켓 교육과정 실습</b><span class="d" data-en="Hands-on practice at the training ground">동물훈련장 현장 실습</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="academy">
+          <div class="im"><img src="assets/cgc-test-lecture.jpg" alt="CGC 테스트 항목 교육" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="CGC test items">CGC 테스트 항목 교육</b><span class="d" data-en="Appearance and grooming among the CGC criteria">외모와 그루밍 등 CGC 평가 항목</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="academy">
           <div class="im tall"><img src="assets/aptec-therapy-cert.jpg" alt="APTEC 소동물 물리치료 수료증" loading="lazy"></div>
           <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="APTEC small animal physical therapy">APTEC 소동물 물리치료 수료증</b><span class="d" data-en="Certificate No. 23-38 · 2023.06.04">제23-38호 · 2023.06.04</span></figcaption>
         </figure>
         <figure class="archive-item" data-org="academy">
           <div class="im tall"><img src="assets/kkf-behavior-cert.jpg" alt="KKF 반려동물행동교정사 2급" loading="lazy"></div>
           <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="KKF Pet Behavior Trainer Level 2">KKF 반려동물행동교정사 2급</b><span class="d" data-en="No. 20160 · 2023.08.25 – 2028.08.24">제20160호 · 2023.08.25~2028.08.24</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="academy">
+          <div class="im fit"><img src="assets/academy-leaflet-front.jpg" alt="펫헬스케어아카데미협회 동물교감 교육 리플릿 앞면" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="Academy leaflet, front">펫헬스케어아카데미협회 리플릿 (앞면)</b><span class="d" data-en="Introducing animal-assisted education">동물교감 교육 소개 · 활동 사진</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="academy">
+          <div class="im fit"><img src="assets/academy-leaflet-back.jpg" alt="펫헬스케어아카데미협회 동물교감 교육 리플릿 뒷면" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="Academy leaflet, back">펫헬스케어아카데미협회 리플릿 (뒷면)</b><span class="d" data-en="Program introduction and history · student faces in the printed photo blurred">교육 소개·주요 이력 · 인쇄 사진 속 학생 얼굴 모자이크</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="academy">
+          <div class="im"><img src="assets/kaha-2025-conference.jpg" alt="2025 한국반려동물학회 추계 공동학술대회 단체사진" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="2025 autumn joint conference">2025 한국반려동물학회 추계 공동학술대회</b><span class="d" data-en="Korean Association of Companion Animal Studies × Daegu Catholic University · 2025.11.29">한국반려동물학회 × 대구가톨릭대 반려동물보건학과 · 2025.11.29</span></figcaption>
         </figure>
         <figure class="archive-item" data-org="public">
           <div class="im"><img src="assets/andong-jinmyeong.jpg" alt="안동진명학교 &lt;찾아갈 개&gt;" loading="lazy"></div>
@@ -1111,6 +1180,18 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
         <figure class="archive-item" data-org="public">
           <div class="im"><img src="assets/kkf-social-committee.jpg" alt="KKF 사회공헌위원회 임명식" loading="lazy"></div>
           <figcaption><span class="orgtag" data-en="Public">공익</span><b data-en="KKF committee appointment ceremony">KKF 사회공헌위원회 임명식</b><span class="d" data-en="Appointment of committee members">위원 위촉과 임명장 수여</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="public">
+          <div class="im"><img src="assets/kkf-social-2025-meeting.jpg" alt="2025 한국애견연맹 사회공헌위원회 총회" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Public">공익</span><b data-en="KKF Social Contribution Committee meeting">한국애견연맹 사회공헌위원회 총회</b><span class="d" data-en="2025 committee meeting (2026.01.11)">2025 사회공헌위원회 총회 (2026.01.11)</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="public">
+          <div class="im tall"><img src="assets/news-interview.jpg" alt="방송 뉴스 스튜디오 인터뷰" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Public">공익</span><b data-en="TV news studio interview">방송 뉴스 인터뷰</b><span class="d" data-en="Interview recorded in the news studio">뉴스 스튜디오에서 진행한 인터뷰</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="public">
+          <div class="im"><img src="assets/school-therapy-class.jpg" alt="초·중등 동물교감 교육 현장" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Public">공익</span><b data-en="Animal-assisted class for school students">초·중등 동물교감 교육 현장</b><span class="d" data-en="Students\u2019 faces blurred · led by Kang Donghun">학생 얼굴 모자이크 · 강동훈 대표 진행</span></figcaption>
         </figure>
         <figure class="archive-item" data-org="public">
           <div class="im"><img src="assets/thesis-kgu.jpg" alt="경기대 석사학위논문 (2025.02)" loading="lazy"></div>
