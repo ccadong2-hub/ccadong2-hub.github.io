@@ -16,7 +16,6 @@
 <meta property="og:image" content="https://ccadong2-hub.github.io/assets/logo-mark.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://ccadong2-hub.github.io/">
-<meta name="google-site-verification" content="1p4eIXAywwIpaGzjKGeEwkoPUxfK3s106utmMI3V2KY">
 <meta name="robots" content="index,follow">
 <script type="application/ld+json">
 {
@@ -393,6 +392,45 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
   .shot img{transition:none}
 }
 
+/* ---------- capability · sub blocks · archive filters ---------- */
+.caps{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:30px}
+.cap{background:var(--paper-2);padding:20px 18px 22px;display:grid;gap:7px;align-content:start}
+.cap .k{font-family:var(--f-latin);font-size:10.5px;letter-spacing:.18em;color:var(--gold);font-weight:600}
+.cap b{font-family:var(--f-display);font-size:15px;font-weight:600;letter-spacing:-.02em;line-height:1.45}
+.cap .d{font-size:12.6px;color:var(--ink-2);line-height:1.65}
+@media (min-width:760px){.caps{grid-template-columns:repeat(5,1fr)}}
+@media (min-width:520px) and (max-width:759px){.caps{grid-template-columns:repeat(2,1fr)}}
+.sub{margin-top:44px}
+.sub-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px}
+.sub-h .lab{font-family:var(--f-latin);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.sub-h h3{font-size:18px;letter-spacing:-.025em}
+.sub .d{margin-top:14px;font-size:13.8px;color:var(--ink-2);line-height:1.85}
+.ph{display:grid;gap:12px;margin-top:20px;grid-template-columns:repeat(2,1fr);min-width:0}
+@media (min-width:760px){.ph{grid-template-columns:repeat(3,1fr);gap:16px}}
+.ph figure{margin:0;background:var(--paper-2);border:1px solid var(--line);overflow:hidden}
+.ph .im{position:relative;background:var(--paper-3)}
+.ph img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.ph .im.tall img{aspect-ratio:3/4}
+.ph figcaption{padding:9px 11px 12px;font-size:12px;line-height:1.55;color:var(--ink-2)}
+.ph figcaption b{display:block;font-size:12.6px;font-weight:600;color:var(--ink);margin-bottom:2px}
+.ph .privacy{position:absolute;left:6px;bottom:6px;background:rgba(10,26,46,.8);color:#fff;font-size:9.5px;letter-spacing:.02em;padding:2px 6px;border-radius:2px}
+.kv{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:18px}
+.kv .r{background:var(--paper-2);display:grid;grid-template-columns:88px 1fr;gap:14px;padding:13px 16px}
+.kv dt{font-family:var(--f-latin);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);padding-top:3px}
+.kv dd{margin:0;font-size:13.4px;line-height:1.7}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-top:22px}
+.filters button{appearance:none;background:var(--paper-2);border:1px solid var(--line);color:var(--ink-2);font-family:var(--f-body);font-size:12.5px;padding:7px 14px;border-radius:100px;cursor:pointer;transition:.2s}
+.filters button:hover{border-color:var(--gold)}
+.filters button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.orgtag{display:inline-block;font-family:var(--f-latin);font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);border-radius:100px;padding:0 6px;margin-bottom:4px}
+.archive-item[hidden]{display:none}
+.archive-item .im{position:relative}
+.archive-item .im.tall img{aspect-ratio:3/4}
+.archive-item figcaption .d{display:block;font-size:11.6px;line-height:1.5;color:var(--ink-2)}
+.hero .hero-body{margin:16px auto 0;max-width:56ch;color:var(--on-hero-3);font-size:clamp(12.6px,3.1vw,13.6px);line-height:1.9}
+.hero-tag{margin:18px auto 0;font-family:var(--f-display);font-size:clamp(13.5px,3.4vw,15px);color:var(--gold-2);letter-spacing:-.01em}
+@media (min-width:760px){.pillars.four{grid-template-columns:repeat(2,1fr)}}
+
 /* ---------- wide ---------- */
 @media (min-width:760px){
   .wrap{padding:0 34px}
@@ -444,6 +482,7 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
       <a href="#wangzzang" data-t="nav_wangzzang">왕짱스쿨</a>
       <a href="#academy" data-t="nav_academy">아카데미협회</a>
       <a href="#public" data-t="nav_public">공익협회</a>
+      <a href="#archive" data-t="nav_archive" data-en="Archive">아카이브</a>
       <a href="#contact" data-t="nav_contact">문의</a>
     </nav>
     <button type="button" class="lang-btn" id="langToggle" data-lang="ko" aria-label="Switch language">ENG</button>
@@ -455,13 +494,15 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
   <div class="wrap hero-in">
     <img class="mark" src="./assets/logo-mark.png" alt="펫헬스케어아카데미 엠블럼">
     <div class="eyebrow">Wangzzang &nbsp;×&nbsp; Pet Healthcare Academy</div>
-    <h1>반려동물과 사람이<br><em>함께 성장하는</em> 곳</h1>
-    <p class="lede">구미에서 반려견 훈련과 돌봄, 반려동물 전문교육, 그리고 동물을 통한 공익 활동을 이어가는 세 조직을 한자리에 모았습니다.</p>
+    <h1 data-en-html="People and Animals Together,<br><em>a Healthier and Happier Community</em>">사람과 동물이 함께<br><em>건강하고 행복한 지역사회</em></h1>
+    <p class="lede" data-en="Value that begins in professional pet practice and carries into education and public good.">반려동물 전문 현장에서 시작해 교육과 공익으로 이어지는 가치</p>
+    <p class="hero-body" data-en="Wangzzang Pet School and the Pet Healthcare Academy bring professional expertise in the companion-animal industry to training and care, professional education, and community public-interest programs. We accumulate experience where real dogs are cared for and guardians are met, develop that experience into education and research, and work toward a healthy community where people and animals live well together.">왕짱반려견스쿨과 펫헬스케어아카데미는 반려동물 산업의 전문성을 바탕으로 훈련·돌봄, 전문교육, 지역사회 공익사업을 수행하고 있습니다. 실제 반려견을 관리하고 보호자를 만나는 현장에서 경험을 축적하고, 그 경험을 교육과 연구로 발전시키며, 사람과 동물이 함께 살아가는 건강한 지역사회를 만들어갑니다.</p>
     <div class="chips">
-      <span class="chip">반려견 훈련 · 돌봄</span>
-      <span class="chip">전문교육 · 진로체험</span>
-      <span class="chip">동물매개 · 공익사업</span>
+      <span class="chip">FIELD · 현장</span>
+      <span class="chip">EDUCATION · 교육</span>
+      <span class="chip">PUBLIC · 공익</span>
     </div>
+    <p class="hero-tag" data-en="From field expertise to education, and from education to value for the community.">현장 전문성에서 교육으로, 교육에서 지역사회의 가치로.</p>
     <div class="hero-meta">
       <span>Est. 2018</span>
       <span>Gumi, Gyeongbuk</span>
@@ -513,11 +554,30 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
   </div>
 </section>
 
-<!-- 02 왕짱반려견스쿨 -->
-<section class="sec" id="wangzzang" style="background:var(--paper-3);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+<!-- 02 주요 운영역량 -->
+<section class="sec" id="capability" style="background:var(--paper-3);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
   <div class="wrap">
     <div class="sec-head rv">
       <span class="num">02</span>
+      <h2 data-en="Operating Capabilities">주요 운영역량</h2>
+      <div class="en">Track record &amp; capability</div>
+      <p class="desc" data-en="Operating capability built in the field, year after year, since 2018.">2018년부터 현장에서 쌓아온 운영 역량입니다.</p>
+    </div>
+    <div class="caps rv">
+      <div class="cap"><span class="k">SINCE 2018</span><b data-en="Professional pet business since 2018">2018년부터 이어온 반려동물 전문사업</b><span class="d" data-en="Kindergarten, training, hotel, grooming and handmade treats in one operation.">유치원·훈련·호텔·미용·수제간식을 하나의 운영 체계로</span></div>
+      <div class="cap"><span class="k">DAILY CARE</span><b data-en="About 25 member dogs cared for per day on average">일평균 약 25두 반려견 회원제 관리</b><span class="d" data-en="Member dogs and guardians met in daily field operations.">회원 반려견과 보호자를 매일 만나는 현장 운영</span></div>
+      <div class="cap"><span class="k">EVENTS</span><b data-en="Regional and national pet culture events">지역·전국 단위 반려동물 문화행사 수행</b><span class="d" data-en="Booths, play zones and stage demonstrations at national pet expos.">전국 규모 펫 박람회 부스·놀이존·무대 시연</span></div>
+      <div class="cap"><span class="k">EDUCATION</span><b data-en="Pet professional education with schools and public institutions">학교·공공기관 연계 반려동물 전문교육 운영</b><span class="d" data-en="School career programs and citizen courses run with public institutions.">학교 진로·직업체험과 공공기관 시민강좌 운영</span></div>
+      <div class="cap"><span class="k">PUBLIC</span><b data-en="Animal-assisted and life-respect community programs">동물교감·생명존중 지역사회 공익사업 추진</b><span class="d" data-en="Animal-assisted activities, life-respect education and animal welfare partnerships.">동물교감활동·생명존중 교육·동물복지 협력</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 왕짱반려견스쿨 -->
+<section class="sec" id="wangzzang" style="background:var(--paper-3);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="num">03</span>
       <h2>왕짱반려견스쿨</h2>
       <div class="en">Wangzzang Pet School · since 2018.04</div>
       <p class="desc">
@@ -596,27 +656,64 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
         <p>보호자 원데이 클래스부터 학교 진로체험·직업체험까지, 반려견 영양과 위생을 배우며 직접 만들어 보는 실습을 운영합니다.</p>
       </article>
     </div>
+    <div class="sub rv">
+      <div class="sub-h"><span class="lab">Field &amp; Event</span><h3>대한민국 펫캉스 부스 · 댕댕이 놀이존</h3></div>
+      <p class="d">지역·전국 단위 반려동물 문화행사에서 왕짱스쿨·펫헬스케어아카데미·행동교정 상담·미용 상담 부스를 함께 열고, 보호자와 반려견이 함께 뛰노는 댕댕이 놀이존을 운영했습니다. 2025 대한민국 펫캉스(G-01~G-04)와 무대 핸들링·시연 현장입니다.</p>
+      <div class="ph">
+        <figure><div class="im"><img src="assets/petcance-2025-booth.jpg" alt="2025 대한민국 펫캉스 왕짱스쿨 부스" loading="lazy"></div><figcaption><b data-en="2025 Korea Petcance booths">2025 대한민국 펫캉스 부스</b><span data-en="Wangzzang School G-01 · Pet Healthcare Academy G-02 · behavior and grooming counseling G-03·G-04">왕짱스쿨 G-01 · 펫헬스케어아카데미 G-02 · 행동교정·미용 상담 G-03·G-04</span></figcaption></figure>
+        <figure><div class="im"><img src="assets/petcance-2025-playzone.jpg" alt="펫캉스 댕댕이 놀이존 운영" loading="lazy"></div><figcaption><b data-en="Petcance dog play zone">펫캉스 댕댕이 놀이존 운영</b><span data-en="An outdoor play zone run with guardians and dogs">보호자와 반려견이 함께한 놀이존 운영</span></figcaption></figure>
+        <figure><div class="im"><img src="assets/petcance-2025-handling.jpg" alt="펫캉스 무대 반려견 핸들링 시연" loading="lazy"></div><figcaption><b data-en="Stage handling demonstration">무대 핸들링 · 시연</b><span data-en="Live handling demonstration on the Petcance stage">펫캉스 무대에서의 반려견 핸들링·시연</span></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="sub rv">
+      <div class="sub-h"><span class="lab">Handmade Treats</span><h3>24시 무인 수제간식 매장</h3></div>
+      <p class="d">구미 인동남길 38-1 1층 무인 매장에서 24시간 언제든 수제간식을 만날 수 있습니다. PET DOG KINDERGARTEN 쇼케이스와 무인 자판기를 함께 운영합니다.</p>
+      <div class="ph">
+        <figure><div class="im"><img src="assets/unmanned-treat-store.jpg" alt="24시 무인 수제간식 자판기와 PET DOG KINDERGARTEN 쇼케이스" loading="lazy"></div><figcaption><b data-en="24-hour unmanned treat store">24시 무인 수제간식 매장</b><span data-en="Vending kiosk and PET DOG KINDERGARTEN showcase">무인 자판기 · PET DOG KINDERGARTEN 쇼케이스</span></figcaption></figure>
+        <figure><div class="im"><img src="assets/snack-cookies.jpg" alt="왕짱 수제쿠키" loading="lazy"></div><figcaption><b data-en="Handmade cookies for dogs and cats">왕짱 수제쿠키 (강아지·고양이)</b><span data-en="Additive-free, house-made treats">무방부제 직제조 수제간식</span></figcaption></figure>
+        <figure><div class="im"><img src="assets/wangzzang-dogs.jpg" alt="왕짱 수제간식 매장과 반려견" loading="lazy"></div><figcaption><b data-en="Treats shop and our dogs">왕짱 수제간식 &amp; 반려견</b><span data-en="Treats and supplies at the Gumi shop">구미 매장의 수제간식과 반려견</span></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="sub rv">
+      <div class="sub-h"><span class="lab">Community School</span><h3>구미미래교육지구 마을학교 「반려꿈터 · 삶을 짓는 놀-터」</h3></div>
+      <p class="d">구미미래교육지원센터와 함께 운영한 마을학교 진로체험입니다. 아이들이 반려견을 만지고 돌보며 생명존중과 책임감을 배우는 「삶을 짓는 놀-터」로, 왕짱스쿨이 운영단체로 참여했습니다.</p>
+      <div class="ph">
+        <figure><div class="im"><img src="assets/dreamteo-2025-1.jpg" alt="반려꿈터 진로체험 단체사진 1" loading="lazy"><span class="privacy" data-en="Student faces blurred">학생 얼굴 모자이크</span></div><figcaption><b data-en="Banryeokkumteo program, group 1">반려꿈터 진로체험 단체 (1)</b><span data-en="Gumi Future Education Support Center × Wangzzang School">구미미래교육지원센터 × 왕짱스쿨</span></figcaption></figure>
+        <figure><div class="im"><img src="assets/dreamteo-2025-2.jpg" alt="반려꿈터 진로체험 단체사진 2" loading="lazy"><span class="privacy" data-en="Student faces blurred">학생 얼굴 모자이크</span></div><figcaption><b data-en="Banryeokkumteo program, group 2">반려꿈터 진로체험 단체 (2)</b><span data-en="Gumi Future Education Support Center × Wangzzang School">구미미래교육지원센터 × 왕짱스쿨</span></figcaption></figure>
+        <figure><div class="im"><img src="assets/dreamteo-2025-3.jpg" alt="2025 마을학교 삶을 짓는 놀-터 반려꿈터 단체사진" loading="lazy"><span class="privacy" data-en="Student faces blurred">학생 얼굴 모자이크</span></div><figcaption><b data-en="2025 Community School 「Nol-teo」">2025 마을학교 「삶을 짓는 놀-터」</b><span data-en="Operated by Wangzzang School · Gumi City and Gyeongbuk Office of Education">운영단체 왕짱스쿨 · 구미시·경상북도교육청</span></figcaption></figure>
+      </div>
+      <div class="note"><b>초상권 보호 안내.</b> 단체사진에 나온 학생(어린이·청소년) 얼굴은 초상권 보호를 위해 모자이크 처리했습니다.</div>
+    </div>
+
+    <div class="sub rv">
+      <div class="sub-h"><span class="lab">Campaign</span><h3>왕짱스쿨 × 굿네이버스 경북사업본부 「방카르(Bankhar) 이야기」</h3></div>
+      <p class="d">몽골 울란바토르 송인올하이르한구의 결연아동 가정 이야기를 웹툰형 카드뉴스로 담은 공동 캠페인입니다. 굿네이버스 해외아동 1:1 결연을 신청한 분께 왕짱스쿨이 애견간식 「멍푸치노」를 증정했습니다. 결연·후원 문의와 접수는 굿네이버스 경북사업본부에서 진행합니다.</p>
+      <div class="ph">
+        <figure><div class="im"><img src="assets/gn-bankhar-cover.jpg" alt="방카르 이야기 캠페인 카드뉴스 표지" loading="lazy"></div><figcaption><b data-en="Campaign cover">캠페인 표지</b><span data-en="Wangzzang School × Good Neighbors Gyeongbuk">왕짱스쿨 × 굿네이버스 경북사업본부</span></figcaption></figure>
+        <figure><div class="im"><img src="assets/gn-bankhar-story.jpg" alt="방카르 이야기 카드뉴스" loading="lazy"></div><figcaption><b data-en="Bankhar Story card news">방카르 이야기 카드뉴스</b><span data-en="A webtoon-style story of a sponsored family in Mongolia">몽골 결연아동 가정의 하루를 담은 카드뉴스</span></figcaption></figure>
+        <figure><div class="im"><img src="assets/gn-bankhar-story-2.jpg" alt="방카르 이야기 카드뉴스 아이의 학교 이야기" loading="lazy"></div><figcaption><b data-en="Bankhar Story card news (2)">방카르 이야기 카드뉴스 (2)</b><span data-en="A child's wish to go to school">아이의 학교 이야기</span></figcaption></figure>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- 03 아카데미협회 -->
+<!-- 04 아카데미협회 -->
 <section class="sec" id="academy">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="num">03</span>
+      <span class="num">04</span>
       <h2>펫헬스케어아카데미협회</h2>
       <div class="en">Pet Healthcare Academy Association · 공동대표 강동훈 · 조재연</div>
-      <p class="desc">
-        반려동물 전문교육 조직입니다. 구미시 애니멀케어센터의 시민교육과 학교 진로·직업체험을 맡아,
-        반려동물을 이해하고 돌보는 기초를 가르칩니다.
-      </p>
+      <p class="desc" data-en="EDUCATION · Connecting expertise to education. A professional pet education organization working with schools and public institutions.">EDUCATION · 전문성을 교육으로 연결하다 — 반려동물 전문교육 및 교육기관 협력 조직입니다.</p>
     </div>
 
     <div class="org-grid">
       <ul class="svc rv">
-        <li><span class="i">01</span><h3>반려동물 전문교육</h3><p>반려동물을 이해하고 돌보는 기초부터 실무까지 다루는 교육</p></li>
-        <li><span class="i">02</span><h3>구미시 애니멀케어센터 시민교육</h3><p>2026년 7~12월 시민강좌(영양·수제간식, 피부·아로마, 반려견 훈련·행동·CSP, 홈케어·마사지, 유기동물과 함께하는 행복한 반려문화) 기획·운영</p></li>
-        <li><span class="i">03</span><h3>학교 진로 · 직업체험</h3><p>수료증 기반 기초교육 · 동물교감 · 수제간식 · CSP · CGC</p></li>
+        <li><span class="i">01</span><h3 data-en="Schools and career education">학교 및 진로교육</h3><p data-en="Career experience in elementary, middle and high schools, special-class programs, and job experience.">초·중·고 진로체험, 특수학급 연계, 직업체험</p></li>
+        <li><span class="i">02</span><h3 data-en="Professional workforce training">전문인력 양성</h3><p data-en="Training and behavior, animal-assisted activity, and qualification course programs.">훈련·행동, 동물교감활동, 자격교육과정</p></li>
+        <li><span class="i">03</span><h3 data-en="Citizen education">시민교육</h3><p data-en="Nutrition and health care, behavior, petiquette, home care and respect for life for guardians and citizens.">보호자 영양·건강관리·행동·펫티켓·홈케어·생명존중</p></li>
       </ul>
 
       <aside class="rv">
@@ -627,27 +724,57 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
         <div class="badge">경북 구미시 인동남길 38-1 2층 · <a href="https://www.instagram.com/pethealthcareacademy" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">@pethealthcareacademy</a></div>
       </aside>
     </div>
+    <div class="sub rv">
+      <div class="sub-h"><span class="lab">Signature Program</span><h3>대표 수행사업 · 2026 구미시민교육프로젝트</h3></div>
+      <p class="d">구미시 애니멀케어센터와 연계해 2026년 7~12월 시민강좌를 기획·운영했습니다. 영양·수제간식, 피부·아로마, 반려견 훈련·행동·CSP, 홈케어·마사지, 유기동물과 함께하는 행복한 반려문화까지 5개 과정입니다.</p>
+      <div class="kv">
+        <div class="r"><dt>Program</dt><dd data-en="2026 Gumi Citizen Education Project — citizen courses in partnership with Gumi Animal Care Center">2026 구미시민교육프로젝트 — 구미시 애니멀케어센터 연계 시민강좌</dd></div>
+        <div class="r"><dt>Courses</dt><dd data-en="Nutrition and handmade treats · skin and aroma care · training, behavior and CSP · home care and massage · happy pet culture with rescued animals">영양·수제간식 · 피부·아로마 · 훈련·행동·CSP · 홈케어·마사지 · 유기동물과 함께하는 행복한 반려문화</dd></div>
+        <div class="r"><dt>Format</dt><dd data-en="Course design, instructor placement and operation; completion certificates issued">과정 설계·강사 배치·운영, 수료증 발급</dd></div>
+      </div>
+    </div>
+
+    <div class="sub rv">
+      <div class="sub-h"><span class="lab">Field Education</span><h3>주요 교육활동</h3></div>
+      <div class="ph">
+        <figure><div class="im"><img src="assets/fire-academy-lecture.jpg" alt="경상북도소방학교 소방대원을 위한 개 포획 대응전략 특강" loading="lazy"></div><figcaption><b data-en="Gyeongbuk Fire Academy special lecture">경상북도소방학교 특강</b><span data-en="「Responding to dog capture for firefighters」 — safety and approach strategy">「소방대원을 위한 개 포획 대응전략」 — 안전한 접근과 대응</span></figcaption></figure>
+        <figure><div class="im"><img src="assets/citizen-training.jpg" alt="구미시 애니멀케어센터 시민강좌 반려견 훈련 과정" loading="lazy"></div><figcaption><b data-en="Citizen course 「Dog Training」">시민강좌 「반려견 훈련 과정」</b><span data-en="Gumi Animal Care Center · behavior, manners, CSP and final evaluation">구미시 애니멀케어센터 · 행동교정·예절교육·CSP·최종평가</span></figcaption></figure>
+        <figure><div class="im tall"><img src="assets/aptec-therapy-cert.jpg" alt="APTEC 소동물 물리치료 교육과정 수료증" loading="lazy"></div><figcaption><b data-en="APTEC small animal physical therapy">APTEC 소동물 물리치료 교육과정 수료</b><span data-en="Certificate No. 23-38 · 2023.06.04">수료증 제23-38호 · 2023.06.04</span></figcaption></figure>
+      </div>
+      <div class="kv">
+        <div class="r"><dt>Schools</dt><dd data-en="School career and job experience programs with completion certificates; special-class linked programs">학교 진로·직업체험(수료증 발급), 특수학급 연계 프로그램</dd></div>
+        <div class="r"><dt>Public</dt><dd data-en="Gumi Animal Care Center citizen courses; Gyeongbuk Fire Academy special lecture">구미시 애니멀케어센터 시민강좌, 경상북도소방학교 특강</dd></div>
+        <div class="r"><dt>Industry</dt><dd data-en="Behavior, grooming and academy counseling booths at Korea Petcance">대한민국 펫캉스 아카데미 상담·미용·행동교정 협업</dd></div>
+      </div>
+    </div>
+
+    <div class="sub rv">
+      <div class="sub-h"><span class="lab">Capability</span><h3>핵심 운영역량</h3></div>
+      <div class="kv">
+        <div class="r"><dt>Expertise</dt><dd data-en="Dog training and behavior, animal-assisted activity, citizen and guardian education">반려견 훈련·행동교정, 동물교감활동, 시민·보호자 교육</dd></div>
+        <div class="r"><dt>Clients</dt><dd data-en="Local governments and public institutions, elementary to high schools and special classes, guardians and citizens, event organizers">지자체·공공기관, 초·중·고 및 특수학급, 보호자·시민, 행사 주최 기관</dd></div>
+        <div class="r"><dt>Strength</dt><dd data-en="Field-based curriculum design, completion-certificate systems, instructor network, institutional partnerships">현장 기반 교육과정 설계, 수료·자격 체계 운영, 강사 네트워크, 기관 협력</dd></div>
+      </div>
+      <div class="note"><b>미래 발전 방향.</b> 학교·공공기관 연계 정규 교육과정을 넓히고, 전문인력 양성 과정을 단계화하며, 시민교육을 지역 단위 정기 과정으로 안착시킵니다.</div>
+    </div>
   </div>
 </section>
 
-<!-- 04 공익협회 -->
+<!-- 05 공익협회 -->
 <section class="sec" id="public" style="background:var(--paper-3);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="num">04</span>
+      <span class="num">05</span>
       <h2>펫헬스케어아카데미공익협회</h2>
       <div class="en">Public Interest Association · 대표 강동훈</div>
-      <p class="desc">
-        동물과의 교감이 필요한 곳에 닿도록 하는 공익 조직입니다.
-        느린학습자와 발달장애인, 특수교육대상자를 위한 동물매개활동과 유기동물·동물복지 사업을 이어갑니다.
-      </p>
+      <p class="desc" data-en="PUBLIC · Social value made together by people and animals. A public-interest organization practicing animal-assisted activity and respect for life.">PUBLIC · 사람과 동물이 함께 만드는 사회적 가치 — 동물교감과 생명존중을 실천하는 공익활동 조직입니다.</p>
     </div>
 
     <div class="org-grid">
       <ul class="svc rv">
-        <li><span class="i">01</span><h3>‘강아지와 함께 크는 우리’</h3><p>느린학습자를 위한 동물교감 프로그램</p></li>
-        <li><span class="i">02</span><h3>동물매개활동</h3><p>발달장애인 · 특수교육대상자와 함께하는 활동</p></li>
-        <li><span class="i">03</span><h3>유기동물 · 동물복지</h3><p>유기동물 구조·보호와 동물복지를 위한 공익사업</p></li>
+        <li><span class="i">01</span><h3 data-en="Animal-assisted activity">동물교감활동</h3><p data-en="Sessions for slow learners, people with developmental disabilities and special-education students">느린학습자·발달장애인·특수교육대상자와 함께하는 동물교감</p></li>
+        <li><span class="i">02</span><h3 data-en="Respect for life education">생명존중 교육</h3><p data-en="Life-respect and animal welfare education for children and the community">아이들과 지역사회를 위한 생명존중·동물복지 교육</p></li>
+        <li><span class="i">03</span><h3 data-en="Animal welfare &amp; community partnership">동물복지 · 지역사회 협력</h3><p data-en="Stray animal rescue and protection links, and partnerships with schools and local institutions">유기동물 구조·보호 연계, 학교·지역 기관과의 협력</p></li>
       </ul>
 
       <aside class="rv">
@@ -658,14 +785,42 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
         <div class="badge">경북 구미시 인동남길 38-1 1층 · 사회적기업 진입 준비 중</div>
       </aside>
     </div>
+    <div class="sub rv">
+      <div class="sub-h"><span class="lab">First Program</span><h3>2026 Stay with Dog — 느린학습자와 함께하는 반려견 교감 프로젝트</h3></div>
+      <p class="d">공익협회의 첫 수행사업입니다. 느린학습자와 반려견이 함께하는 교감 프로그램으로, 회기별 만족도 조사와 정서평가를 실시해 변화를 기록했습니다.</p>
+      <div class="kv">
+        <div class="r"><dt>Program</dt><dd data-en="2026 Stay with Dog — dog-assisted program with slow learners">2026 Stay with Dog — 느린학습자와 함께하는 반려견 교감 프로젝트</dd></div>
+        <div class="r"><dt>Evaluation</dt><dd data-en="Satisfaction survey for each session and emotional assessment">회기별 만족도 조사 및 정서평가 실시</dd></div>
+        <div class="r"><dt>Partner</dt><dd data-en="Gyeongbuk office of education and special-education linked field programs">칠곡교육지원청·안동진명학교 등 특수교육 연계 현장</dd></div>
+      </div>
+    </div>
+
+    <div class="sub rv">
+      <div class="sub-h"><span class="lab">Field</span><h3>주요 활동 현장</h3></div>
+      <div class="ph">
+        <figure><div class="im"><img src="assets/kkf-social-committee.jpg" alt="한국애견연맹 사회공헌위원회 임명식" loading="lazy"></div><figcaption><b data-en="KKF Social Contribution Committee appointment">KKF 사회공헌위원회 임명식</b><span data-en="Korean Kennel Federation · committee member appointment">한국애견연맹 · 위원 위촉과 임명장 수여</span></figcaption></figure>
+        <figure><div class="im"><img src="assets/kkf-social-field.jpg" alt="한국애견연맹 사회공헌위원회 현장" loading="lazy"></div><figcaption><b data-en="KKF Social Contribution Committee in the field">KKF 사회공헌위원회 현장</b><span data-en="A healthy society made by people and dogs together">사람과 반려동물이 함께 만드는 건강한 사회</span></figcaption></figure>
+        <figure><div class="im"><img src="assets/andong-jinmyeong.jpg" alt="안동진명학교 찾아갈 개" loading="lazy"></div><figcaption><b data-en="Andong Jinmyeong School 「A Dog to Visit」">안동진명학교 &lt;찾아갈 개&gt;</b><span data-en="Special school career and job experience festival">특수학교 진로·직업체험 페스티벌</span></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="sub rv">
+      <div class="sub-h"><span class="lab">Capability</span><h3>핵심 운영역량</h3></div>
+      <div class="kv">
+        <div class="r"><dt>Expertise</dt><dd data-en="Design and operation of animal-assisted activity programs; field experience with special education and slow learners">동물매개활동 프로그램 설계·운영, 특수교육·느린학습자 현장 경험</dd></div>
+        <div class="r"><dt>Evidence</dt><dd data-en="Session-based satisfaction surveys and emotional assessment recorded as program evidence">회기별 만족도 조사·정서평가로 성과 기록</dd></div>
+        <div class="r"><dt>Partners</dt><dd data-en="Offices of education, special schools, welfare institutions and animal welfare organizations">교육지원청·특수학교·복지기관·동물복지 단체</dd></div>
+      </div>
+      <div class="note"><b>미래 발전 방향.</b> 동물교감·생명존중 프로그램을 지역 사회서비스 모델로 구축하고, 사회적기업으로의 발전을 준비합니다. 유기동물 구조·보호 활동은 지역 기관과 연계해 이어갑니다.</div>
+    </div>
   </div>
 </section>
 
-<!-- 05 활동 현장 -->
+<!-- 06 활동 현장 -->
 <section class="sec" id="field">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="num">05</span>
+      <span class="num">06</span>
       <h2>활동 현장</h2>
       <div class="en">Field notes</div>
     </div>
@@ -689,11 +844,11 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
   </div>
 </section>
 
-<!-- 06 대표 -->
+<!-- 07 대표 -->
 <section class="sec" id="ceo" style="background:var(--paper-3);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="num">06</span>
+      <span class="num">07</span>
       <h2>대표 소개</h2>
       <div class="en">Representative</div>
     </div>
@@ -705,6 +860,8 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
         <p class="ceo-roles">
           왕짱반려견스쿨 대표 · 펫헬스케어아카데미협회 공동대표 · 펫헬스케어아카데미공익협회 대표
         </p>
+        <p class="ceo-roles" style="margin-top:4px" data-en="Pet industry entrepreneur · trainer · educator · researcher in animal-assisted activity">반려동물 전문사업가 · 훈련사 · 교육자 · 동물매개활동 연구자</p>
+        <p class="quote" style="margin-top:20px" data-en="“Experience it in the field, share it through education, and prove it through research.”">“현장에서 경험하고, 교육으로 나누며, 연구로 증명하겠습니다.”</p>
 
         <div class="cv">
           <h3>현직 <em>Current</em></h3>
@@ -725,6 +882,8 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
           <h3>공인 자격 · 수상 · 위촉 <em>Certifications &amp; Awards</em></h3>
           <ul>
             <li><span class="org">제1회 국가자격 반려동물행동지도사</span><span class="pos">국가자격</span></li>
+            <li><span class="org" data-en="KKF Pet Behavior Trainer Level 2 (No. 20160)">KKF 반려동물행동교정사 2급 (제20160호)</span><span class="pos">2023.08.25 – 2028.08.24</span></li>
+            <li><span class="org" data-en="APTEC Certificate of Small Animal Physical Therapy (No. 23-38)">APTEC 소동물 물리치료 교육과정 수료 (제23-38호)</span><span class="pos">2023.06.04</span></li>
             <li><span class="org">제83회 KKF 전국 핸들링 콘테스트</span><span class="pos">대상 · 금상 · 동상 (2022)</span></li>
             <li><span class="org">Canine Conditioning Fitness Coach</span><span class="pos">Do More With Your Dog! (2021)</span></li>
             <li><span class="org">노령견복지사 · KKF IGP 세미나 수료</span><span class="pos">전문자격·수료</span></li>
@@ -755,7 +914,7 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
         <div class="cv">
           <h3>학력 <em>Education</em></h3>
           <ul>
-            <li><span class="org">경기대학교 동물매개자연치유 석사 (2025.02 졸업)</span><span class="pos">논문: 동물매개활동과 느린학습자</span></li>
+            <li><span class="org" data-en="Kyonggi University, Graduate School of Alternative Medicine, Animal-Assisted Nature Healing (M.A., 2025.02)">경기대학교 대체의학대학원 동물매개자연치유 전공 (석사, 2025.02 졸업)</span><span class="pos">논문: 동물매개활동과 느린학습자</span></li>
             <li><span class="org">사회복지학 학사</span><span class="pos">&nbsp;</span></li>
           </ul>
         </div>
@@ -781,40 +940,192 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
       </div>
     </div>
 
-    <div style="margin-top:52px">
-      <div class="sec-head rv" style="margin-bottom:8px">
-        <span class="num">ARCHIVE</span>
-        <h3 style="font-size:22px;margin:6px 0 4px">현장 · 시설 · 학술 아카이브</h3>
-        <p class="desc">왕짱스쿨 훈련·수중재활 현장, 세미나·수료식, 상장·자격 및 경기대 석사학위논문 실물 기록입니다. (석적점·구미 인동남길 거점 운영, 구 구평동 거점은 이전 완료)</p>
-      </div>
-      <div class="archive-grid rv">
-        <figure class="archive-item"><img src="assets/facility-ext.jpg" alt="왕짱스쿨 건물 외관"><figcaption><b>왕짱애견유치원 석적점 전경</b>훈련·유치원·돌봄 전문 공간</figcaption></figure>
-        <figure class="archive-item"><img src="assets/facility-pool.jpg" alt="왕짱스쿨 실내 수중재활 풀"><figcaption><b>석적점 실내 수중재활 풀</b>반려견 수중재활·수중런닝머신</figcaption></figure>
-        <figure class="archive-item"><img src="assets/facility-hall.jpg" alt="왕짱애견유치원 실내 교육홀"><figcaption><b>석적점 실내 교육·유치원 홀</b>반려견 사회화·행동교육 공간</figcaption></figure>
-        <figure class="archive-item"><img src="assets/training-agility.jpg" alt="강동훈 대표 어질리티 훈련"><figcaption><b>야외 어질리티 훈련</b>강동훈 대표 · 활동견 핸들링</figcaption></figure>
-        <figure class="archive-item"><img src="assets/training-seminar.jpg" alt="왕짱애견스쿨 DOG SEMINAR"><figcaption><b>왕짱애견스쿨 DOG SEMINAR</b>보호자·반려견 야외 세미나</figcaption></figure>
-        <figure class="archive-item"><img src="assets/wangzzang-dogs.jpg" alt="왕짱 수제간식 매장과 반려견"><figcaption><b>왕짱 수제간식 &amp; 반려견</b>무방부제 강아지·고양이 수제간식</figcaption></figure>
-        <figure class="archive-item"><img src="assets/edu-animal-cert.jpg" alt="구미시·구미대 동물교감교육활동사 수료식"><figcaption><b>동물교감교육활동사 수료식</b>구미시·구미대학교 연계 과정</figcaption></figure>
-        <figure class="archive-item"><img src="assets/thesis-kgu.jpg" alt="경기대학교 석사학위논문"><figcaption><b>경기대 석사학위논문 (2025.02)</b>중학생 느린학습자 동물매개활동 연구</figcaption></figure>
-        <figure class="archive-item"><img src="assets/awards-shelf.jpg" alt="상장·자격증·위촉장"><figcaption><b>상장 · 위촉장 · 자격 증빙</b>KKF 핸들링 대상·금상 외</figcaption></figure>
-        <figure class="archive-item"><img src="assets/ynce-mou.jpg" alt="영남이공대학교 가족회사 협약"><figcaption><b>영남이공대 가족회사 협약 (2025.05)</b>산학협력 · 현장실습 연계</figcaption></figure>
-        <figure class="archive-item"><img src="assets/andong-jinmyeong.jpg" alt="안동진명학교 찾아갈 개 동물교감"><figcaption><b>안동진명학교 &lt;찾아갈 개&gt;</b>특수학교 진로·직업체험 페스티벌</figcaption></figure>
-        <figure class="archive-item"><img src="assets/kkf-social-field.jpg" alt="한국애견연맹 사회공헌위원회 현장"><figcaption><b>KKF 사회공헌위원회 현장</b>사람과 반려동물이 함께 만드는 건강한 사회</figcaption></figure>
-        <figure class="archive-item"><img src="assets/snack-cookies.jpg" alt="왕짱 수제간식 벚꽃딸기·브로콜리치즈쿠키"><figcaption><b>왕짱 수제쿠키 (강아지·고양이)</b>무방부제 직제조 수제간식</figcaption></figure>
-        <figure class="archive-item"><img src="assets/monami-seminar.jpg" alt="국제 반려견 훈련 세미나"><figcaption><b>국내외 훈련 세미나 교류</b>Monami Land · Malý Lumpík</figcaption></figure>
-        <figure class="archive-item"><img src="assets/kkf-csp-patch.jpg" alt="한국애견연맹 CSP 사회화 테스트 인증견 패치"><figcaption><b>KKF CSP 사회화 테스트</b>인증견 공식 패치 · 평가 연계</figcaption></figure>
-        <figure class="archive-item"><img src="assets/citizen-training.jpg" alt="구미시 애니멀케어센터 시민강좌 반려견 훈련 과정 강의" loading="lazy"><figcaption><b>시민강좌 「반려견 훈련 과정」</b>구미시 애니멀케어센터 · 행동교정·예절교육·CSP·최종평가</figcaption></figure>
-      </div>
-    </div>
+
 
   </div>
 </section>
 
-<!-- 07 문의 -->
+<!-- 08 기술개발 및 현장실증 협력 -->
+<section class="sec" id="research" style="background:var(--paper-3);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="num">08</span>
+      <h2>기술개발 및 현장실증 협력</h2>
+      <div class="en">Field-Based Research &amp; Innovation</div>
+      <p class="desc" data-en="Where field operations connect to technology development, field validation and academic research.">현장 운영 경험을 기술 개발과 현장 실증, 학술연구로 연결하는 협력 분야입니다.</p>
+    </div>
+    <div class="pillars four rv">
+      <article class="pillar">
+        <div class="k"><span>01</span><span class="role">Behavior · Safety · Welfare</span></div>
+        <h3 data-en="Behavior, safety and welfare technology">반려동물 행동·안전·복지 기술</h3>
+        <p data-en="Collaboration on behavior assessment, safety management and welfare technology for companion animals.">반려동물 행동 평가·안전 관리·복지 향상을 위한 기술 협력</p>
+      </article>
+      <article class="pillar">
+        <div class="k"><span>02</span><span class="role">Lost · Abandoned</span></div>
+        <h3 data-en="Support systems for lost and abandoned animals">유실·유기 반려동물 구조 지원 시스템</h3>
+        <p data-en="Systems that help find, protect and return lost or abandoned companion animals.">유실·유기 반려동물의 발견·보호·반환을 돕는 시스템</p>
+      </article>
+      <article class="pillar">
+        <div class="k"><span>03</span><span class="role">Field Usability</span></div>
+        <h3 data-en="Field usability evaluation of industry equipment">반려동물 산업용 장비 현장 사용성 평가</h3>
+        <p data-en="Evaluating equipment and devices with the dogs, guardians and staff who use them every day.">반려견·보호자·현장 인력이 실제로 쓰는 장비·기기의 사용성 평가</p>
+      </article>
+      <article class="pillar">
+        <div class="k"><span>04</span><span class="role">Data · Research</span></div>
+        <h3 data-en="Academic research and policy proposals from field data">실증 데이터 기반 학술연구 및 정책 제안</h3>
+        <p data-en="Turning field records into research and proposals for policy on companion animal culture.">현장 기록을 학술연구와 반려동물 정책 제안으로</p>
+      </article>
+    </div>
+    <div class="note"><b>구분 안내.</b> 신규 기술개발 및 실증사업은 현재 검토·협력 추진 단계이며, 확정된 사업실적과 구분합니다.</div>
+  </div>
+</section>
+
+<!-- 09 아카이브 -->
+<section class="sec" id="archive">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="num">09</span>
+      <h2>아카이브</h2>
+      <div class="en">Archive · by business</div>
+      <p class="desc" data-en="Field records of the three organizations, sorted by business. Use the tabs to see one business at a time.">왕짱반려견스쿨 · 펫헬스케어아카데미협회 · 펫헬스케어아카데미공익협회의 사업별 기록입니다. 탭으로 한 사업의 사진만 모아 볼 수 있습니다.</p>
+    </div>
+    <div class="filters" role="group" aria-label="사업별 필터">
+      <button type="button" data-filter="all" aria-pressed="true" data-en="All (30)">전체 30</button>
+      <button type="button" data-filter="wangzzang" aria-pressed="false" data-en="Wangzzang (21)">왕짱반려견스쿨 21</button>
+      <button type="button" data-filter="academy" aria-pressed="false" data-en="Academy (5)">아카데미협회 5</button>
+      <button type="button" data-filter="public" aria-pressed="false" data-en="Public (4)">공익협회 4</button>
+    </div>
+    <div class="archive-grid rv" id="agrid">
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/facility-ext.jpg" alt="왕짱애견유치원 석적점 전경" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Wangzzang kindergarten, Seokjeok">왕짱애견유치원 석적점 전경</b><span class="d" data-en="Dedicated training, kindergarten and care space">훈련·유치원·돌봄 전문 공간</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/facility-pool.jpg" alt="석적점 실내 수중재활 풀" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Indoor hydrotherapy pool, Seokjeok">석적점 실내 수중재활 풀</b><span class="d" data-en="Canine hydrotherapy and underwater treadmill">반려견 수중재활·수중런닝머신</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/facility-hall.jpg" alt="석적점 실내 교육·유치원 홀" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Indoor education hall, Seokjeok">석적점 실내 교육·유치원 홀</b><span class="d" data-en="Space for socialization and behavior training">반려견 사회화·행동교육 공간</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/training-agility.jpg" alt="야외 어질리티 훈련" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Outdoor agility training">야외 어질리티 훈련</b><span class="d" data-en="Handling practice with our working dogs">강동훈 대표 · 활동견 핸들링</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/training-seminar.jpg" alt="왕짱애견스쿨 DOG SEMINAR" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Wangzzang DOG SEMINAR">왕짱애견스쿨 DOG SEMINAR</b><span class="d" data-en="Outdoor seminar for guardians and dogs">보호자·반려견 야외 세미나</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/unmanned-treat-store.jpg" alt="24시 무인 수제간식 매장" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="24-hour unmanned treat store">24시 무인 수제간식 매장</b><span class="d" data-en="Vending kiosk and kindergarten showcase">무인 자판기 · PET DOG KINDERGARTEN 쇼케이스</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/snack-cookies.jpg" alt="왕짱 수제쿠키 (강아지·고양이)" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Handmade cookies for dogs and cats">왕짱 수제쿠키 (강아지·고양이)</b><span class="d" data-en="Additive-free, house-made treats">무방부제 직제조 수제간식</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/wangzzang-dogs.jpg" alt="왕짱 수제간식 &amp; 반려견" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Treats shop and our dogs">왕짱 수제간식 &amp; 반려견</b><span class="d" data-en="Additive-free treats for dogs and cats">무방부제 강아지·고양이 수제간식</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/petcance-2025-booth.jpg" alt="2025 대한민국 펫캉스 부스" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="2025 Korea Petcance booths">2025 대한민국 펫캉스 부스</b><span class="d" data-en="School, academy, behavior and grooming counseling">왕짱스쿨·펫헬스케어아카데미·행동교정·미용 상담</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/petcance-2025-playzone.jpg" alt="펫캉스 댕댕이 놀이존 운영" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Petcance dog play zone">펫캉스 댕댕이 놀이존 운영</b><span class="d" data-en="Outdoor play zone for guardians and dogs">보호자·반려견이 함께한 야외 놀이존</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/petcance-2025-handling.jpg" alt="펫캉스 무대 핸들링·시연" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Stage handling demonstration">펫캉스 무대 핸들링·시연</b><span class="d" data-en="Live handling on the event stage">전람회·행사 반려견 핸들링 현장</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/dreamteo-2025-1.jpg" alt="반려꿈터 진로체험 단체 (1)" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Banryeokkumteo group (1)">반려꿈터 진로체험 단체 (1)</b><span class="d" data-en="Gumi Future Education Center × Wangzzang · student faces blurred">구미미래교육지원센터 × 왕짱스쿨 · 학생 얼굴 모자이크</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/dreamteo-2025-2.jpg" alt="반려꿈터 진로체험 단체 (2)" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Banryeokkumteo group (2)">반려꿈터 진로체험 단체 (2)</b><span class="d" data-en="Gumi Future Education Center × Wangzzang · student faces blurred">구미미래교육지원센터 × 왕짱스쿨 · 학생 얼굴 모자이크</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/dreamteo-2025-3.jpg" alt="2025 마을학교 「삶을 짓는 놀-터」" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="2025 Community School 「Nol-teo」">2025 마을학교 「삶을 짓는 놀-터」</b><span class="d" data-en="Operated by Wangzzang · student faces blurred">반려꿈터 운영단체 왕짱스쿨 · 학생 얼굴 모자이크</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/gn-bankhar-cover.jpg" alt="「방카르 이야기」 캠페인 표지" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Bankhar Story campaign cover">「방카르 이야기」 캠페인 표지</b><span class="d" data-en="Wangzzang School × Good Neighbors Gyeongbuk">왕짱스쿨 × 굿네이버스 경북사업본부</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/gn-bankhar-story.jpg" alt="방카르 이야기 카드뉴스" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Bankhar Story card news">방카르 이야기 카드뉴스</b><span class="d" data-en="A webtoon-style story of a sponsored family in Mongolia">몽골 결연아동 가정의 하루를 담은 story</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/gn-bankhar-story-2.jpg" alt="방카르 이야기 카드뉴스 (2)" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Bankhar Story card news (2)">방카르 이야기 카드뉴스 (2)</b><span class="d" data-en="A child's wish for school and how to join">아이의 학교 이야기와 후원 안내</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/awards-shelf.jpg" alt="상장·위촉장·자격 증빙" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="Awards, appointments and certificates">상장·위촉장·자격 증빙</b><span class="d" data-en="KKF handling Grand Prize and Gold Award">KKF 핸들링 대상·금상 외</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/ynce-mou.jpg" alt="영남이공대 가족회사 협약 (2025.05)" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="YNC family company MOU (2025.05)">영남이공대 가족회사 협약 (2025.05)</b><span class="d" data-en="Industry-academic cooperation and field training">산학협력·현장실습 연계</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/monami-seminar.jpg" alt="국내외 훈련 세미나 교류" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="International training seminar exchange">국내외 훈련 세미나 교류</b><span class="d" data-en="Seminar exchange with overseas trainers">Monami Land · Malý Lumpík</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="wangzzang">
+          <div class="im"><img src="assets/kkf-csp-patch.jpg" alt="KKF CSP 사회화 테스트" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="KKF CSP socialization test">KKF CSP 사회화 테스트</b><span class="d" data-en="Certification patch and evaluation">인증견 공식 패치·평가 연계</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="academy">
+          <div class="im"><img src="assets/edu-animal-cert.jpg" alt="동물교감교육활동사 수료식" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="Animal-assisted educator graduation">동물교감교육활동사 수료식</b><span class="d" data-en="Program run with Gumi City and Gumi University">구미시·구미대학교 연계 과정</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="academy">
+          <div class="im"><img src="assets/citizen-training.jpg" alt="시민강좌 「반려견 훈련 과정」" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="Citizen course 「Dog Training」">시민강좌 「반려견 훈련 과정」</b><span class="d" data-en="Gumi Animal Care Center · behavior, manners, CSP, final evaluation">구미시 애니멀케어센터 · 행동교정·예절교육·CSP·최종평가</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="academy">
+          <div class="im"><img src="assets/fire-academy-lecture.jpg" alt="경상북도소방학교 특강" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="Gyeongbuk Fire Academy lecture">경상북도소방학교 특강</b><span class="d" data-en="「Responding to dog capture for firefighters」">「소방대원을 위한 개 포획 대응전략」</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="academy">
+          <div class="im tall"><img src="assets/aptec-therapy-cert.jpg" alt="APTEC 소동물 물리치료 수료증" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="APTEC small animal physical therapy">APTEC 소동물 물리치료 수료증</b><span class="d" data-en="Certificate No. 23-38 · 2023.06.04">제23-38호 · 2023.06.04</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="academy">
+          <div class="im tall"><img src="assets/kkf-behavior-cert.jpg" alt="KKF 반려동물행동교정사 2급" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="KKF Pet Behavior Trainer Level 2">KKF 반려동물행동교정사 2급</b><span class="d" data-en="No. 20160 · 2023.08.25 – 2028.08.24">제20160호 · 2023.08.25~2028.08.24</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="public">
+          <div class="im"><img src="assets/andong-jinmyeong.jpg" alt="안동진명학교 &lt;찾아갈 개&gt;" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Public">공익</span><b data-en="Andong Jinmyeong School">안동진명학교 &lt;찾아갈 개&gt;</b><span class="d" data-en="Special school career and job experience festival">특수학교 진로·직업체험 페스티벌</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="public">
+          <div class="im"><img src="assets/kkf-social-field.jpg" alt="KKF 사회공헌위원회 현장" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Public">공익</span><b data-en="KKF Social Contribution Committee">KKF 사회공헌위원회 현장</b><span class="d" data-en="A healthy society made by people and dogs">사람과 반려동물이 함께 만드는 건강한 사회</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="public">
+          <div class="im"><img src="assets/kkf-social-committee.jpg" alt="KKF 사회공헌위원회 임명식" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Public">공익</span><b data-en="KKF committee appointment ceremony">KKF 사회공헌위원회 임명식</b><span class="d" data-en="Appointment of committee members">위원 위촉과 임명장 수여</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="public">
+          <div class="im"><img src="assets/thesis-kgu.jpg" alt="경기대 석사학위논문 (2025.02)" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Public">공익</span><b data-en="Kyonggi University master's thesis (2025.02)">경기대 석사학위논문 (2025.02)</b><span class="d" data-en="Research on animal-assisted activity for slow learners">중학생 느린학습자 동물매개활동 연구</span></figcaption>
+        </figure>
+    </div>
+    <div class="note"><b>사진 게시 원칙.</b> 학생이 나온 단체사진은 얼굴을 모자이크하고, 외부 기관 담당자의 연락처가 담긴 이미지는 게시하지 않습니다.</div>
+  </div>
+</section>
+
+<!-- 10 문의 -->
 <section class="sec contact" id="contact">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="num">07</span>
+      <span class="num">10</span>
       <h2>문의</h2>
       <div class="en">Contact</div>
       <p class="desc">반려동물(강아지·고양이) 수제간식, 강아지 훈련·IGP·복종·행동교정·행동수정·그루밍·수중재활·수중런닝머신 상담, 동물매개자연치유·교육·유기동물 구조 공익사업 협력 문의는 전화나 이메일로 연락 주세요.</p>
@@ -1013,6 +1324,7 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
   var selectors = 'header b, .nav a, .hero h1, .hero .lede, .chips .chip, .sec-head h2, .sec-head .desc, .about-lead .quote, .pillar h3, .pillar p, .pillar .go, .svc h3, .svc p, .card-navy h3, .card-navy dt, .card-navy .acts a, aside .note b, aside .note, .gallery figcaption .t, .gallery figcaption .m, .ceo-name, .ceo-roles, .cv h3, .cv .org, .foot .ask';
   var nodes = [];
   document.querySelectorAll(selectors).forEach(function(el){
+    if(el.hasAttribute('data-en') || el.hasAttribute('data-en-html')) return;
     var rawHtml = el.innerHTML.replace(/\s+/g,' ').trim();
     var rawText = el.textContent.replace(/\s+/g,' ').trim();
     for(var i=0;i<dict.length;i++){
@@ -1024,7 +1336,19 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
     }
   });
 
+  function applyAttrs(lang){
+    document.querySelectorAll('[data-en]').forEach(function(el){
+      if(el.dataset.koText === undefined) el.dataset.koText = el.textContent;
+      el.textContent = (lang === 'en') ? el.getAttribute('data-en') : el.dataset.koText;
+    });
+    document.querySelectorAll('[data-en-html]').forEach(function(el){
+      if(el.dataset.koHtml === undefined) el.dataset.koHtml = el.innerHTML;
+      el.innerHTML = (lang === 'en') ? el.getAttribute('data-en-html') : el.dataset.koHtml;
+    });
+  }
+
   function applyLang(lang){
+    applyAttrs(lang);
     nodes.forEach(function(n){
       if(lang === 'en'){
         if(n.isH) n.el.innerHTML = n.en;
@@ -1038,6 +1362,21 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
     btn.textContent = (lang === 'en') ? 'KOR' : 'ENG';
     try{ sessionStorage.setItem('wz_lang', lang); }catch(e){}
   }
+
+  // 사업별 아카이브 필터
+  (function(){
+    var fbtns = document.querySelectorAll('.filters button');
+    var items = document.querySelectorAll('.archive-item');
+    fbtns.forEach(function(b){
+      b.addEventListener('click', function(){
+        var f = b.getAttribute('data-filter');
+        fbtns.forEach(function(o){ o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+        items.forEach(function(it){
+          it.hidden = !(f === 'all' || it.getAttribute('data-org') === f);
+        });
+      });
+    });
+  })();
 
   btn.addEventListener('click', function(){
     var cur = btn.getAttribute('data-lang') || 'ko';
