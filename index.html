@@ -411,6 +411,8 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
 .ph .im{position:relative;background:var(--paper-3)}
 .ph img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 .ph .im.tall img{aspect-ratio:3/4}
+.ph .im.fit img{aspect-ratio:auto;object-fit:contain;background:var(--paper-3)}
+.ph.single{grid-template-columns:1fr}
 .ph figcaption{padding:9px 11px 12px;font-size:12px;line-height:1.55;color:var(--ink-2)}
 .ph figcaption b{display:block;font-size:12.6px;font-weight:600;color:var(--ink);margin-bottom:2px}
 .ph .privacy{position:absolute;left:6px;bottom:6px;background:rgba(10,26,46,.8);color:#fff;font-size:9.5px;letter-spacing:.02em;padding:2px 6px;border-radius:2px}
@@ -810,6 +812,9 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
     <div class="sub rv">
       <div class="sub-h"><span class="lab">Press</span><h3 data-en="Broadcast coverage — Assistant Dog Walker programme (kt HCN, 2026.12)">보도 — 어시스턴트 독워커 양성과정 (kt HCN 핫콘뉴스, 2026.12)</h3></div>
       <p class="d" data-en="The graduation ceremony of the Assistant Dog Walker training programme, hosted by Gumi City and Local &amp; Social Biz and organized by our association, was held at the Gumi Animal Care Center on 12 December 2026. Twenty elementary school students completed the three-session programme that began on 24 October, and about 30 students and parents attended.">구미시·지역과소셜비즈가 주최하고 협회가 주관한 ‘어시스턴트 독워커 양성과정’ 수료식이 2026년 12월 12일 구미시 애니멀케어센터에서 열렸습니다. 10월 24일부터 3회에 걸쳐 진행된 교육을 초등학생 20명이 수료했고, 학생·학부모 30여 명이 참석했습니다.</p>
+      <div class="ph single">
+        <figure><div class="im fit"><img src="assets/press-hcn-dogwalker-2026.jpg" alt="kt HCN 핫콘뉴스 방송 화면 — 경북 초등학생들, 반려동물 관련 직업 체험 프로그램 수료" loading="lazy"></div><figcaption><b data-en="kt HCN Hot Con News — broadcast screen">kt HCN 핫콘뉴스 방송 화면</b><span data-en="「Gyeongbuk elementary students complete companion-animal career experience programme」 · 2026.12.12">「경북 초등학생들, 반려동물 관련 직업 체험 프로그램 수료」 · 2026.12.12</span></figcaption></figure>
+      </div>
       <div class="kv">
         <div class="r"><dt>Program</dt><dd data-en="Assistant Dog Walker training programme · three sessions from 24 October 2026">어시스턴트 독워커 양성과정 · 2026.10.24부터 3회 진행</dd></div>
         <div class="r"><dt>Role</dt><dd data-en="Hosted by Gumi City and Local &amp; Social Biz, organized by the Public Interest Association">구미시·지역과소셜비즈 주최 · 펫헬스케어아카데미공익협회 주관</dd></div>
@@ -1029,10 +1034,10 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
       <p class="desc" data-en="Field records of the three organizations, sorted by business. Use the tabs to see one business at a time.">왕짱반려견스쿨 · 펫헬스케어아카데미협회 · 펫헬스케어아카데미공익협회의 사업별 기록입니다. 탭으로 한 사업의 사진만 모아 볼 수 있습니다.</p>
     </div>
     <div class="filters" role="group" aria-label="사업별 필터">
-      <button type="button" data-filter="all" aria-pressed="true" data-en="All (62)">전체 62</button>
+      <button type="button" data-filter="all" aria-pressed="true" data-en="All (63)">전체 63</button>
       <button type="button" data-filter="wangzzang" aria-pressed="false" data-en="Wangzzang (38)">왕짱반려견스쿨 38</button>
       <button type="button" data-filter="academy" aria-pressed="false" data-en="Academy (15)">아카데미협회 15</button>
-      <button type="button" data-filter="public" aria-pressed="false" data-en="Public (9)">공익협회 9</button>
+      <button type="button" data-filter="public" aria-pressed="false" data-en="Public (10)">공익협회 10</button>
     </div>
     <div class="archive-grid rv" id="agrid">
         <figure class="archive-item" data-org="wangzzang">
@@ -1248,6 +1253,10 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
           <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="AsiaToday — KCCI Daegu-Gyeongbuk branch opening">아시아투데이 — 한국기업인증원 대구경북지사 개소</b><span class="d" data-en="Branch director Kang Donghun · 2025.11.05">대구경북지사장 강동훈 · 2025.11.05</span></figcaption>
         </figure>
         <figure class="archive-item" data-org="public">
+          <div class="im fit"><img src="assets/press-hcn-dogwalker-2026.jpg" alt="kt HCN 핫콘뉴스 어시스턴트 독워커 양성과정 수료 보도 화면" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Public">공익</span><b data-en="kt HCN Hot Con News — Assistant Dog Walker programme completion">kt HCN 핫콘뉴스 — 어시스턴트 독워커 양성과정 수료</b><span class="d" data-en="Broadcast screen capture · Gumi Animal Care Center · 2026.12.12">방송 화면 캡처 · 구미시 애니멀케어센터 · 2026.12.12</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="public">
           <div class="im"><img src="assets/andong-jinmyeong.jpg" alt="안동진명학교 &lt;찾아갈 개&gt;" loading="lazy"></div>
           <figcaption><span class="orgtag" data-en="Public">공익</span><b data-en="Andong Jinmyeong School">안동진명학교 &lt;찾아갈 개&gt;</b><span class="d" data-en="Special school career and job experience festival">특수학교 진로·직업체험 페스티벌</span></figcaption>
         </figure>
@@ -1284,7 +1293,7 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
           <figcaption><span class="orgtag" data-en="Public">공익</span><b data-en="Gumi Federation of Micro Enterprises chairman's award">구미시 소상공인연합회 의장상</b><span class="d" data-en="National Chilgok Forest Center · 2025.11.25">국립칠곡숲체원 · 2025.11.25</span></figcaption>
         </figure>
     </div>
-    <div class="note" data-en-html="&lt;b&gt;Photo policy.&lt;/b&gt; Faces in group photos with students are blurred, and images containing the phone numbers of outside contacts are not published."><b>사진 게시 원칙.</b> 학생이 나온 단체사진은 얼굴을 모자이크하고, 외부 기관 담당자의 연락처가 담긴 이미지는 게시하지 않습니다.</div>
+    <div class="note" data-en-html="&lt;b&gt;Photo policy.&lt;/b&gt; Faces in group photos with students are blurred, and images containing the phone numbers of outside contacts are not published. Broadcast screen captures are used as the broadcaster released them."><b>사진 게시 원칙.</b> 학생이 나온 단체사진은 얼굴을 모자이크하고, 외부 기관 담당자의 연락처가 담긴 이미지는 게시하지 않습니다. 방송 보도 화면은 방송사가 공개한 원본 그대로 사용합니다.</div>
   </div>
 </section>
 
