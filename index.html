@@ -430,6 +430,7 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
 .archive-item .im.tall img{aspect-ratio:3/4}
 .archive-item .im.fit img{aspect-ratio:auto;object-fit:contain;background:#fff}
 .archive-item figcaption .d{display:block;font-size:11.6px;line-height:1.5;color:var(--ink-2)}
+.archive-item .im .privacy{position:absolute;left:6px;bottom:6px;background:rgba(10,26,46,.8);color:#fff;font-size:9.5px;letter-spacing:.02em;padding:2px 6px;border-radius:2px}
 .hero .hero-body{margin:16px auto 0;max-width:56ch;color:var(--on-hero-3);font-size:clamp(12.6px,3.1vw,13.6px);line-height:1.9}
 .hero-tag{margin:18px auto 0;font-family:var(--f-display);font-size:clamp(13.5px,3.4vw,15px);color:var(--gold-2);letter-spacing:-.01em}
 @media (min-width:760px){.pillars.four{grid-template-columns:repeat(2,1fr)}}
@@ -1034,10 +1035,10 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
       <p class="desc" data-en="Field records of the three organizations, sorted by business. Use the tabs to see one business at a time.">왕짱반려견스쿨 · 펫헬스케어아카데미협회 · 펫헬스케어아카데미공익협회의 사업별 기록입니다. 탭으로 한 사업의 사진만 모아 볼 수 있습니다.</p>
     </div>
     <div class="filters" role="group" aria-label="사업별 필터">
-      <button type="button" data-filter="all" aria-pressed="true" data-en="All (63)">전체 63</button>
+      <button type="button" data-filter="all" aria-pressed="true" data-en="All (70)">전체 70</button>
       <button type="button" data-filter="wangzzang" aria-pressed="false" data-en="Wangzzang (38)">왕짱반려견스쿨 38</button>
-      <button type="button" data-filter="academy" aria-pressed="false" data-en="Academy (15)">아카데미협회 15</button>
-      <button type="button" data-filter="public" aria-pressed="false" data-en="Public (10)">공익협회 10</button>
+      <button type="button" data-filter="academy" aria-pressed="false" data-en="Academy (18)">아카데미협회 18</button>
+      <button type="button" data-filter="public" aria-pressed="false" data-en="Public (14)">공익협회 14</button>
     </div>
     <div class="archive-grid rv" id="agrid">
         <figure class="archive-item" data-org="wangzzang">
@@ -1193,6 +1194,18 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
           <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="HCN News — 2025 Korea Petcance in Gumi">HCN 뉴스 — 2025 대한민국 펫캉스</b><span class="d" data-en="Interview with the W School director · 2025.07.25">W스쿨 대표 인터뷰 · 2025.07.25</span></figcaption>
         </figure>
         <figure class="archive-item" data-org="academy">
+          <div class="im"><img src="assets/edu-stray-culture-2026-class.jpg" alt="유기동물과 함께하는 행복한 반려문화 시민교육" loading="lazy"><span class="privacy" data-en="Participant's face blurred">수강생 얼굴 모자이크</span></div>
+          <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="Citizen class 「Happy Pet Culture with Rescued Animals」">「유기동물과 함께하는 행복한 반려문화」 시민교육</b><span class="d" data-en="Gumi Animal Care Center · 2026.12.17">구미시 애니멀케어센터 · 2026.12.17</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="academy">
+          <div class="im tall"><img src="assets/edu-stray-culture-2026-catroom.jpg" alt="애니멀케어센터 고양이방 견학" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="Shelter walkthrough — cat room">보호시설 견학 · 고양이방</b><span class="d" data-en="Gumi Animal Care Center · 2026.12.17">구미시 애니멀케어센터 · 2026.12.17</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="academy">
+          <div class="im tall"><img src="assets/edu-stray-culture-2026-shelter.jpg" alt="애니멀케어센터 보호실과 강아지 견학" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="Shelter walkthrough — kennel">보호시설 견학 · 강아지 보호실</b><span class="d" data-en="Stray animal care and adoption process explained on site">유기동물 보호·입양 절차 현장 안내</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="academy">
           <div class="im"><img src="assets/edu-animal-cert.jpg" alt="동물교감교육활동사 수료식" loading="lazy"></div>
           <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="Animal-assisted educator graduation">동물교감교육활동사 수료식</b><span class="d" data-en="Program run with Gumi City and Gumi University">구미시·구미대학교 연계 과정</span></figcaption>
         </figure>
@@ -1253,6 +1266,22 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
           <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="AsiaToday — KCCI Daegu-Gyeongbuk branch opening">아시아투데이 — 한국기업인증원 대구경북지사 개소</b><span class="d" data-en="Branch director Kang Donghun · 2025.11.05">대구경북지사장 강동훈 · 2025.11.05</span></figcaption>
         </figure>
         <figure class="archive-item" data-org="public">
+          <div class="im tall"><img src="assets/mou-kfme-academy-2026.jpg" alt="KFME 구미시소상공인연합회 × 펫헬스케어아카데미공익협회 업무협약(MOU) 체결 기념사진" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Public">공익</span><b data-en="KFME Gumi × Public Interest Association — MOU signed">KFME 구미시소상공인연합회 × 공익협회 업무협약(MOU) 체결</b><span class="d" data-en="Gumi Animal Care Center · 2026.12.17 14:00">구미시 애니멀케어센터 · 2026.12.17 14:00</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="public">
+          <div class="im tall"><img src="assets/mou-kfme-academy-2026-signing.jpg" alt="업무협약서 서명" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Public">공익</span><b data-en="Signing the agreement">업무협약서 서명</b><span class="d" data-en="Representatives of both organizations · 2026.12.17">양 기관 대표 서명 · 2026.12.17</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="public">
+          <div class="im"><img src="assets/aac-donggang-2026-sign.jpg" alt="사회복지법인 대구가톨릭사회복지회 강동주간보호센터 표지" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Public">공익</span><b data-en="Caritas Daegu — Donggang Day Care Center">사회복지법인 대구가톨릭사회복지회 강동주간보호센터</b><span class="d" data-en="One-year animal-assisted program wrap-up · 2026.12.17">1년 동물매개활동 마무리 · 2026.12.17</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="public">
+          <div class="im"><img src="assets/aac-donggang-2026-gift.jpg" alt="강동주간보호센터 연말 나눔 물품 전달" loading="lazy"></div>
+          <figcaption><span class="orgtag" data-en="Public">공익</span><b data-en="Year-end donation handover">연말 나눔 전달</b><span class="d" data-en="Closing the year of animal-assisted activities · 2026.12.17">동물매개활동 마무리와 연말 기부 · 2026.12.17</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="public">
           <div class="im fit"><img src="assets/press-hcn-dogwalker-2026.jpg" alt="kt HCN 핫콘뉴스 어시스턴트 독워커 양성과정 수료 보도 화면" loading="lazy"></div>
           <figcaption><span class="orgtag" data-en="Public">공익</span><b data-en="kt HCN Hot Con News — Assistant Dog Walker programme completion">kt HCN 핫콘뉴스 — 어시스턴트 독워커 양성과정 수료</b><span class="d" data-en="Broadcast screen capture · Gumi Animal Care Center · 2026.12.12">방송 화면 캡처 · 구미시 애니멀케어센터 · 2026.12.12</span></figcaption>
         </figure>
@@ -1293,7 +1322,7 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
           <figcaption><span class="orgtag" data-en="Public">공익</span><b data-en="Gumi Federation of Micro Enterprises chairman's award">구미시 소상공인연합회 의장상</b><span class="d" data-en="National Chilgok Forest Center · 2025.11.25">국립칠곡숲체원 · 2025.11.25</span></figcaption>
         </figure>
     </div>
-    <div class="note" data-en-html="&lt;b&gt;Photo policy.&lt;/b&gt; Faces in group photos with students are blurred, and images containing the phone numbers of outside contacts are not published. Broadcast screen captures are used as the broadcaster released them."><b>사진 게시 원칙.</b> 학생이 나온 단체사진은 얼굴을 모자이크하고, 외부 기관 담당자의 연락처가 담긴 이미지는 게시하지 않습니다. 방송 보도 화면은 방송사가 공개한 원본 그대로 사용합니다.</div>
+    <div class="note" data-en-html="&lt;b&gt;Photo policy.&lt;/b&gt; Faces of students and of participants in public classes are blurred, and images containing the phone numbers of outside contacts are not published. Broadcast screen captures are used as the broadcaster released them."><b>사진 게시 원칙.</b> 학생과 시민강좌 수강생의 얼굴은 모자이크하고, 외부 기관 담당자의 연락처가 담긴 이미지는 게시하지 않습니다. 방송 보도 화면은 방송사가 공개한 원본 그대로 사용합니다.</div>
   </div>
 </section>
 
