@@ -413,6 +413,12 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
 .ph .im.tall img{aspect-ratio:3/4}
 .ph .im.fit img{aspect-ratio:auto;object-fit:contain;background:var(--paper-3)}
 .ph.single{grid-template-columns:1fr}
+.ph.vid{grid-template-columns:1fr}
+@media (min-width:760px){.ph.vid{grid-template-columns:repeat(2,1fr);gap:16px}}
+.ph video{width:100%;height:auto;aspect-ratio:16/9;display:block;background:#000}
+.ph.vid a.vlink{display:block;position:relative}
+.ph.vid a.vlink img{aspect-ratio:16/9;object-fit:cover}
+.ph .im .vtag{position:absolute;left:8px;top:8px;z-index:2;background:rgba(10,26,46,.86);color:#fff;font-size:10.5px;letter-spacing:.02em;padding:3px 8px;border-radius:2px;pointer-events:none}
 .ph figcaption{padding:9px 11px 12px;font-size:12px;line-height:1.55;color:var(--ink-2)}
 .ph figcaption b{display:block;font-size:12.6px;font-weight:600;color:var(--ink);margin-bottom:2px}
 .ph .privacy{position:absolute;left:6px;bottom:6px;background:rgba(10,26,46,.8);color:#fff;font-size:9.5px;letter-spacing:.02em;padding:2px 6px;border-radius:2px}
@@ -431,6 +437,7 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
 .archive-item .im.fit img{aspect-ratio:auto;object-fit:contain;background:#fff}
 .archive-item figcaption .d{display:block;font-size:11.6px;line-height:1.5;color:var(--ink-2)}
 .archive-item .im .privacy{position:absolute;left:6px;bottom:6px;background:rgba(10,26,46,.8);color:#fff;font-size:9.5px;letter-spacing:.02em;padding:2px 6px;border-radius:2px}
+.archive-item .im .vtag{position:absolute;left:6px;top:6px;background:rgba(10,26,46,.86);color:#fff;font-size:9.5px;letter-spacing:.02em;padding:2px 6px;border-radius:2px;pointer-events:none}
 .hero .hero-body{margin:16px auto 0;max-width:56ch;color:var(--on-hero-3);font-size:clamp(12.6px,3.1vw,13.6px);line-height:1.9}
 .hero-tag{margin:18px auto 0;font-family:var(--f-display);font-size:clamp(13.5px,3.4vw,15px);color:var(--gold-2);letter-spacing:-.01em}
 @media (min-width:760px){.pillars.four{grid-template-columns:repeat(2,1fr)}}
@@ -749,6 +756,38 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
       </div>
     </div>
 
+    <div class="sub rv" id="academy-press">
+      <div class="sub-h"><span class="lab">Press</span><h3 data-en="Broadcast coverage — Gumi Animal Care Center citizen courses (kt HCN News Wide, 2026.12)">보도 — 구미시 애니멀케어센터 시민강좌 (kt HCN 뉴스와이드, 2026.12)</h3></div>
+      <p class="d" data-en="kt HCN News Wide reported on the Gumi Animal Care Center citizen courses run under the 2026 Gumi Citizen Education Project. The two videos show the companion-dog massage and home-care citizen class held at the center on 12 December 2026, and a News Wide feature looking back on the center’s education programme in 2026.">kt HCN 뉴스와이드가 2026 구미시민교육프로젝트로 운영한 구미시 애니멀케어센터 시민강좌를 보도했습니다. 2026년 12월 12일 센터에서 열린 반려견 마사지·홈케어 시민강좌 현장을 다룬 보도와, 2026년 센터의 교육 프로그램을 돌아보는 보도 두 편을 영상으로 올립니다.</p>
+      <div class="ph vid">
+        <figure>
+          <div class="im">
+            <video class="hcnvid" controls preload="none" playsinline poster="assets/press-hcn-massage-2026.jpg" width="1280" height="720" aria-label="kt HCN 뉴스와이드 — 손끝으로 전하는 사랑… 구미서 열린 반려견 마사지 교육">
+              <source src="assets/hcn-newswide-massage-2026.mp4" type="video/mp4">
+              <a href="assets/hcn-newswide-massage-2026.mp4">영상 보기</a>
+            </video>
+            <span class="vtag" data-en="▶ Play video">▶ 영상 재생</span>
+          </div>
+          <figcaption><b data-en="kt HCN News Wide — 「Love delivered by fingertips: companion-dog massage class held in Gumi」">kt HCN 뉴스와이드 — 「손끝으로 전하는 사랑… 구미서 열린 반려견 마사지 교육」</b><span data-en="Gumi Animal Care Center citizen course 「Companion-dog massage &amp; home care」 · 2026.12.12">구미시 애니멀케어센터 시민강좌 「반려동물 마사지·홈케어」 · 2026.12.12</span></figcaption>
+        </figure>
+        <figure>
+          <div class="im">
+            <video class="hcnvid" controls preload="none" playsinline poster="assets/press-hcn-animalcare-2026.jpg" width="1280" height="720" aria-label="kt HCN 뉴스와이드 — '배울수록 커지는 사랑'… 구미애니멀케어센터 교육 호응">
+              <source src="assets/hcn-newswide-animalcare-2026.mp4" type="video/mp4">
+              <a href="assets/hcn-newswide-animalcare-2026.mp4">영상 보기</a>
+            </video>
+            <span class="vtag" data-en="▶ Play video">▶ 영상 재생</span>
+          </div>
+          <figcaption><b data-en="kt HCN News Wide — 「‘The more you learn, the love grows’: Gumi Animal Care Center education draws warm response」">kt HCN 뉴스와이드 — 「'배울수록 커지는 사랑'… 구미애니멀케어센터 교육 호응」</b><span data-en="News Wide feature on Gumi Animal Care Center education · 2026.12">구미시 애니멀케어센터 시민교육 보도 · 2026.12</span></figcaption>
+        </figure>
+      </div>
+      <div class="kv">
+        <div class="r"><dt>Media</dt><dd data-en="kt HCN News Wide — regional news programme of kt HCN (Hot Contents &amp; News)">kt HCN 뉴스와이드 — kt HCN(핫콘뉴스) 지역 뉴스 프로그램</dd></div>
+        <div class="r"><dt>Program</dt><dd data-en="2026 Gumi Citizen Education Project — Gumi Animal Care Center citizen courses (nutrition and handmade treats, skin and aroma care, training, behavior and CSP, home care and massage, happy pet culture with rescued animals)">2026 구미시민교육프로젝트 — 구미시 애니멀케어센터 시민강좌 (영양·수제간식, 피부·아로마, 훈련·행동·CSP, 홈케어·마사지, 유기동물과 함께하는 행복한 반려문화)</dd></div>
+        <div class="r"><dt>Article</dt><dd><a href="https://www.hcnnews.co.kr/news/articleView.html?idxno=56271" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" data-en="Hot Con News — 「‘The more you learn, the love grows’: Gumi Animal Care Center education draws response」 (Jeon Bo-geun, 2026.08.12)">핫콘뉴스 — 「'배울수록 커지는 사랑'… 구미애니멀케어센터 교육 호응」 (전보근 기자 · 2026.08.12)</a></dd></div>
+      </div>
+    </div>
+
     <div class="sub rv">
       <div class="sub-h"><span class="lab">Field Education</span><h3 data-en="Key education activities">주요 교육활동</h3></div>
       <div class="ph">
@@ -949,7 +988,7 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
         <div class="cv">
           <h3>전직 <em>Former</em></h3>
           <ul>
-            <li><span class="org">전 구미대학교 반려동물케어과 초빙교수<span class="tag">전직</span></span><span class="pos">2024 – 2026.02</span></li>
+            <li><span class="org">전 구미대학교 반려동물케어과 초빙교수<span class="tag">전직</span></span><span class="pos">2024 – 2025.12</span></li>
           </ul>
         </div>
 
@@ -971,7 +1010,8 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
             <li><span class="org"><a href="https://www.youtube.com/watch?v=gcPR-JveCZM" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">[희망발언대] 강동훈 반려동물 훈련사</a></span><span class="pos">kt HCN 핫콘뉴스</span></li>
             <li><span class="org"><a href="https://www.youtube.com/watch?v=7N9Eb3IDduo" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">[구미] 소중한 이야기 - 왕짱스쿨 강동훈 대표</a></span><span class="pos">HCN PLAY</span></li>
             <li><span class="org"><a href="https://www.hcnnews.co.kr/news/articleView.html?idxno=57135" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">[희망발언대] 구미시 애니멀케어센터 시민교육 프로젝트 인터뷰</a></span><span class="pos">핫콘뉴스(HCN)</span></li>
-            <li><span class="org"><a href="https://www.hcnnews.co.kr/news/articleView.html?idxno=56271" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">구미애니멀케어센터 반려동물 시민강좌 호응 (조재연 강사)</a></span><span class="pos">핫콘뉴스(HCN)</span></li>
+            <li><span class="org"><a href="#academy-press" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" data-en="Love delivered by fingertips: companion-dog massage class held in Gumi — kt HCN News Wide broadcast">손끝으로 전하는 사랑… 구미서 열린 반려견 마사지 교육 — kt HCN 뉴스와이드 보도</a> <a href="#academy-press" style="color:var(--gold);white-space:nowrap;text-decoration:underline;text-underline-offset:3px;" title="보도 영상 보기" data-en="▶ Video">▶ 영상</a></span><span class="pos" data-en="kt HCN News Wide (2026.12)">kt HCN 뉴스와이드 (2026.12)</span></li>
+            <li><span class="org"><a href="https://www.hcnnews.co.kr/news/articleView.html?idxno=56271" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" data-en="‘The more you learn, the love grows’: Gumi Animal Care Center education draws warm response (Hot Con News article)">'배울수록 커지는 사랑'… 구미애니멀케어센터 교육 호응 (조재연 강사)</a> <a href="#academy-press" style="color:var(--gold);white-space:nowrap;text-decoration:underline;text-underline-offset:3px;" title="보도 영상 보기" data-en="▶ Video">▶ 영상</a></span><span class="pos" data-en="Hot Con News (HCN) · 2026.08.12">핫콘뉴스(HCN) (2026.08.12)</span></li>
             <li><span class="org"><a href="https://v.daum.net/v/z813y1XS1J" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">구미 반려동물 박람회 &apos;대한민국 펫캉스&apos; 강동훈 훈련사 인터뷰</a></span><span class="pos">HCN·연합뉴스TV (2026.07)</span></li>
             <li><span class="org"><a href="https://www.thekkf.or.kr/new_home/news/board/content.php?seq=11655" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">한국애견연맹(KKF) 사회공헌위원회 공식 출범 (강동훈 위원)</a></span><span class="pos">한국애견연맹 (2025.03)</span></li>
             <li><span class="org"><a href="https://www.hidomin.com/news/articleView.html?idxno=588068" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">칠곡교육지원청 특수교육대상학생 여름 계절학교 · 왕짱스쿨 동물교감</a></span><span class="pos">경북도민일보 (2025.07)</span></li>
@@ -1037,9 +1077,9 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
       <p class="desc" data-en="Field records of the three organizations, sorted by business. Use the tabs to see one business at a time.">왕짱반려견스쿨 · 펫헬스케어아카데미협회 · 펫헬스케어아카데미공익협회의 사업별 기록입니다. 탭으로 한 사업의 사진만 모아 볼 수 있습니다.</p>
     </div>
     <div class="filters" role="group" aria-label="사업별 필터">
-      <button type="button" data-filter="all" aria-pressed="true" data-en="All (70)">전체 70</button>
+      <button type="button" data-filter="all" aria-pressed="true" data-en="All (72)">전체 72</button>
       <button type="button" data-filter="wangzzang" aria-pressed="false" data-en="Wangzzang (38)">왕짱반려견스쿨 38</button>
-      <button type="button" data-filter="academy" aria-pressed="false" data-en="Academy (18)">아카데미협회 18</button>
+      <button type="button" data-filter="academy" aria-pressed="false" data-en="Academy (20)">아카데미협회 20</button>
       <button type="button" data-filter="public" aria-pressed="false" data-en="Public (14)">공익협회 14</button>
     </div>
     <div class="archive-grid rv" id="agrid">
@@ -1194,6 +1234,14 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
         <figure class="archive-item" data-org="wangzzang">
           <div class="im fit"><img src="assets/press-hcn-petcance-2025.jpg" alt="HCN 뉴스 2025 대한민국 펫캉스 구미 개막 보도" loading="lazy"></div>
           <figcaption><span class="orgtag" data-en="Wangzzang">왕짱</span><b data-en="HCN News — 2025 Korea Petcance in Gumi">HCN 뉴스 — 2025 대한민국 펫캉스</b><span class="d" data-en="Interview with the W School director · 2025.07.25">W스쿨 대표 인터뷰 · 2025.07.25</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="academy">
+          <a href="#academy-press" title="보도 영상 보기"><div class="im"><img src="assets/press-hcn-massage-2026.jpg" alt="kt HCN 뉴스와이드 — 손끝으로 전하는 사랑… 구미서 열린 반려견 마사지 교육 방송 화면" loading="lazy"><span class="vtag" data-en="▶ Video">▶ 영상</span></div></a>
+          <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="kt HCN News Wide — Companion-dog massage class in Gumi">kt HCN 뉴스와이드 — 반려견 마사지 시민강좌</b><span class="d" data-en="Gumi Animal Care Center · 2026.12.12">구미시 애니멀케어센터 · 2026.12.12</span></figcaption>
+        </figure>
+        <figure class="archive-item" data-org="academy">
+          <a href="#academy-press" title="보도 영상 보기"><div class="im"><img src="assets/press-hcn-animalcare-2026.jpg" alt="kt HCN 뉴스와이드 — '배울수록 커지는 사랑'… 구미애니멀케어센터 교육 호응 방송 화면" loading="lazy"><span class="vtag" data-en="▶ Video">▶ 영상</span></div></a>
+          <figcaption><span class="orgtag" data-en="Academy">아카데미</span><b data-en="kt HCN News Wide — Gumi Animal Care Center education">kt HCN 뉴스와이드 — 구미시 애니멀케어센터 교육 호응</b><span class="d" data-en="Gumi Animal Care Center citizen education · 2026.12">구미시 애니멀케어센터 시민교육 · 2026.12</span></figcaption>
         </figure>
         <figure class="archive-item" data-org="academy">
           <div class="im"><img src="assets/edu-stray-culture-2026-class.jpg" alt="유기동물과 함께하는 행복한 반려문화 시민교육" loading="lazy"><span class="privacy" data-en="Participant's face blurred">수강생 얼굴 모자이크</span></div>
@@ -1593,6 +1641,15 @@ figcaption .m{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;colo
   try{
     if(sessionStorage.getItem('wz_lang') === 'en'){ applyLang('en'); }
   }catch(e){}
+})();
+</script>
+<script>
+(function(){
+  document.querySelectorAll('video.hcnvid').forEach(function(v){
+    var t=v.parentNode.querySelector('.vtag'); if(!t) return;
+    v.addEventListener('play',function(){ t.style.display='none'; });
+    v.addEventListener('ended',function(){ t.style.display=''; });
+  });
 })();
 </script>
 </body>
